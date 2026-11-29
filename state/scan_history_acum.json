@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-09-20T02:05:25.036338+00:00",
-    "matched_count": 0,
-    "all_count": 6323,
-    "jobs": []
-  },
-  {
     "date": "2026-09-20T02:26:50.335256+00:00",
     "matched_count": 0,
     "all_count": 6385,
@@ -1435,5 +1429,20 @@
     "matched_count": 0,
     "all_count": 7049,
     "jobs": []
+  },
+  {
+    "date": "2026-11-29T16:11:02.123389+00:00",
+    "matched_count": 1,
+    "all_count": 7081,
+    "jobs": [
+      {
+        "title": "Field Interpreter (Arabic), P3 (Temporary Job Opening)",
+        "company": "UN OHCHR - Office of the High Commissioner for Human Rights",
+        "url": "https://www.impactpool.org/jobs/1249944",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "impactpool"
+      }
+    ]
   }
 ]

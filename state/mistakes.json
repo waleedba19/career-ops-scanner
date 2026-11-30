@@ -82,6 +82,10 @@
       {
         "reason": "open_pool_onsite_or_restricted",
         "date": "2026-11-28T16:07:44.386407+00:00"
+      },
+      {
+        "reason": "open_pool_onsite_or_restricted",
+        "date": "2026-11-30T20:08:32.882988+00:00"
       }
     ]
   },
@@ -94,7 +98,7 @@
     ]
   },
   "categories": {
-    "Arabic Translation": 9,
+    "Arabic Translation": 10,
     "Translation (any pair)": 5,
     "Language Services (company)": 1,
     "Admin": 1
@@ -176,5 +180,5 @@
       "date": "2026-11-28T16:07:44.386429+00:00"
     }
   ],
-  "updated": "2026-11-28T16:07:44.386434+00:00"
+  "updated": "2026-11-30T20:08:32.883013+00:00"
 }

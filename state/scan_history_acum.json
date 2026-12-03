@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-09-20T12:09:34.305704+00:00",
-    "matched_count": 2,
-    "all_count": 6372,
-    "jobs": [
-      {
-        "title": "Arabic language translator/interpreter(Tour guide)",
-        "company": "Let's tour Afghanistan Agency",
-        "url": "https://af.linkedin.com/jobs/view/arabic-language-translator-interpreter-tour-guide-at-let-s-tour-afghanistan-agency-4467312630",
-        "score": 100,
-        "category": "Translation (any pair)",
-        "source": "linkedin"
-      },
-      {
-        "title": "Translator",
-        "company": "Career Executive \u8d5b\u777f\u4eba\u529b\u8d44\u6e90",
-        "url": "https://sa.linkedin.com/jobs/view/translator-at-career-executive-%E8%B5%9B%E7%9D%BF%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90-4468446410",
-        "score": 100,
-        "category": "Translation (any pair)",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-09-20T17:04:05.132454+00:00",
     "matched_count": 0,
     "all_count": 6209,
@@ -1453,5 +1430,20 @@
     "matched_count": 0,
     "all_count": 6803,
     "jobs": []
+  },
+  {
+    "date": "2026-12-03T08:55:30.715806+00:00",
+    "matched_count": 1,
+    "all_count": 6882,
+    "jobs": [
+      {
+        "title": "English\u2192 Arabic | Legal Translators",
+        "company": "BIG Language Solutions",
+        "url": "https://ae.linkedin.com/jobs/view/english%E2%86%92-arabic-legal-translators-at-big-language-solutions-4496949798",
+        "score": 92,
+        "category": "Arabic Translation",
+        "source": "linkedin"
+      }
+    ]
   }
 ]

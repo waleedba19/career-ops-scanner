@@ -143,5 +143,17 @@
     "red_flags": [],
     "positive_signals": [],
     "last_updated": "2026-11-30T20:09:05.889729+00:00"
+  },
+  "BIG Language Solutions": {
+    "name": "BIG Language Solutions",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-03T08:55:04.712155+00:00"
   }
 }

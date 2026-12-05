@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-09-20T18:30:46.011964+00:00",
-    "matched_count": 1,
-    "all_count": 6360,
-    "jobs": [
-      {
-        "title": "Translator",
-        "company": "Talent Ferry1",
-        "url": "https://ve.linkedin.com/jobs/view/translator-at-talent-ferry1-4469807534",
-        "score": 100,
-        "category": "Translation (any pair)",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-09-21T13:49:32.001539+00:00",
     "matched_count": 1,
     "all_count": 6307,
@@ -1454,5 +1439,11 @@
         "source": "linkedin"
       }
     ]
+  },
+  {
+    "date": "2026-12-05T16:18:59.541528+00:00",
+    "matched_count": 0,
+    "all_count": 6926,
+    "jobs": []
   }
 ]

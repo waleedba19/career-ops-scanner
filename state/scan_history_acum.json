@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-09-21T13:49:32.001539+00:00",
-    "matched_count": 1,
-    "all_count": 6307,
-    "jobs": [
-      {
-        "title": "Translator",
-        "company": "QIMA",
-        "url": "https://sa.linkedin.com/jobs/view/translator-at-qima-4131762517",
-        "score": 100,
-        "category": "Translation (any pair)",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-09-21T20:20:17.957838+00:00",
     "matched_count": 0,
     "all_count": 6410,
@@ -1444,6 +1429,12 @@
     "date": "2026-12-05T16:18:59.541528+00:00",
     "matched_count": 0,
     "all_count": 6926,
+    "jobs": []
+  },
+  {
+    "date": "2026-12-06T16:19:39.236218+00:00",
+    "matched_count": 0,
+    "all_count": 6916,
     "jobs": []
   }
 ]

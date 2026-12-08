@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-09-22T11:34:18.501563+00:00",
-    "matched_count": 1,
-    "all_count": 6352,
-    "jobs": [
-      {
-        "title": "Translator",
-        "company": "Zeekr International",
-        "url": "https://my.linkedin.com/jobs/view/translator-at-zeekr-international-4458144901",
-        "score": 100,
-        "category": "Translation (any pair)",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-09-22T11:41:08.816691+00:00",
     "matched_count": 0,
     "all_count": 6410,
@@ -1436,5 +1421,20 @@
     "matched_count": 0,
     "all_count": 6926,
     "jobs": []
+  },
+  {
+    "date": "2026-12-08T19:33:42.795174+00:00",
+    "matched_count": 1,
+    "all_count": 7061,
+    "jobs": [
+      {
+        "title": "Arabic Linguist CAT II - CENTCOM",
+        "company": "Amentum",
+        "url": "https://kw.linkedin.com/jobs/view/arabic-linguist-cat-ii-centcom-at-amentum-4499452610",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
+      }
+    ]
   }
 ]

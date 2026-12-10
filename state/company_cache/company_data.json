@@ -2,16 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Interpreter (Arabic)": {
-    "name": "Interpreter (Arabic)",
-    "legitimacy_score": 50,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [],
-    "last_updated": "2026-11-10T15:36:41.791597+00:00"
-  },
   "United Nations Office at Nairobi": {
     "name": "United Nations Office at Nairobi",
     "legitimacy_score": 60,
@@ -155,5 +145,15 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-03T08:55:04.712155+00:00"
+  },
+  "TRANSLATOR, ARABIC": {
+    "name": "TRANSLATOR, ARABIC",
+    "legitimacy_score": 50,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [],
+    "last_updated": "2026-12-10T23:56:51.358892+00:00"
   }
 }

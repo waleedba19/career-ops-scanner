@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-09-22T13:02:06.629984+00:00",
-    "matched_count": 0,
-    "all_count": 6411,
-    "jobs": []
-  },
-  {
     "date": "2026-09-22T13:24:45.428548+00:00",
     "matched_count": 0,
     "all_count": 6415,
@@ -1443,6 +1437,21 @@
         "score": 77,
         "category": "Arabic Translation",
         "source": "impactpool"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12T00:25:54.281767+00:00",
+    "matched_count": 1,
+    "all_count": 6937,
+    "jobs": [
+      {
+        "title": "Arabic Linguist CAT III",
+        "company": "Amentum",
+        "url": "https://bh.linkedin.com/jobs/view/arabic-linguist-cat-iii-at-amentum-4501378947",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
       }
     ]
   }

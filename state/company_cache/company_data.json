@@ -2,18 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "International Committee of the Red Cross - ICRC": {
-    "name": "International Committee of the Red Cross - ICRC",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-12T15:57:12.117187+00:00"
-  },
   "Welo Global": {
     "name": "Welo Global",
     "legitimacy_score": 50,
@@ -143,5 +131,15 @@
     "red_flags": [],
     "positive_signals": [],
     "last_updated": "2026-12-10T23:56:51.358892+00:00"
+  },
+  "UNSMIL - United Nations Support Mission in Libya": {
+    "name": "UNSMIL - United Nations Support Mission in Libya",
+    "legitimacy_score": 50,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [],
+    "last_updated": "2026-12-12T23:06:05.741601+00:00"
   }
 }

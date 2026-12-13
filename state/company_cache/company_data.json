@@ -2,16 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Welo Global": {
-    "name": "Welo Global",
-    "legitimacy_score": 50,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [],
-    "last_updated": "2026-11-13T15:19:44.276123+00:00"
-  },
   "IOM - International Organization for Migration": {
     "name": "IOM - International Organization for Migration",
     "legitimacy_score": 50,

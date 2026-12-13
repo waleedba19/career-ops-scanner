@@ -25,7 +25,7 @@
       "matches Arabic Translation profile"
     ],
     "dup_pool": true,
-    "ai_insight": "{\n  \"technical_skills\": {\"score\": 55, \"reason\": \"Job matches Arabic translation need\"},\n  \"experience_match\": {\"score\": 55, \"reason\": \"Direct legal/academic translation background\"},\n  \"behavioral_fit\": {\"score\": 20, \"reason\": \"Candidate prefers remote, job likely on\u2011site\"},\n  \"location_logistics\": ",
+    "ai_insight": "{\n  \"technical_skills\": {\"score\": 55, \"reason\": \"Exact Arabic\u2011English translation needed\"},\n  \"experience_match\": {\"score\": 55, \"reason\": \"Direct legal/academic translation background\"},\n  \"behavioral_fit\": {\"score\": 30, \"reason\": \"Prefers remote, job on\u2011",
     "urgency_score": 0,
     "desperation_index": 40,
     "pain_points": "Needs native Arabic speaker (rare); Translation backlog / scaling",
@@ -46,15 +46,15 @@
     },
     "company_legitimacy": 50,
     "company_summary": "",
-    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/UNSMIL - United Nations Suppor_TRANSLATOR, ARABIC_20261213.pdf",
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/UNSMIL - United Nations Suppor_TRANSLATOR, ARABIC_20261214.pdf",
     "cover_letter_type": "translation",
     "cover_letter_ai": false,
-    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/UNSMIL - United Nations Suppor_TRANSLATOR, ARABIC_20261213.json",
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/UNSMIL - United Nations Suppor_TRANSLATOR, ARABIC_20261214.json",
     "interview_prep_generated": true,
     "interview_question_count": 12,
     "lifecycle_status": "old",
     "found_date": "2026-12-12T23:06:06.173520+00:00",
-    "expires_date": "2026-12-15T23:06:06.173520+00:00",
-    "scan_date": "2026-12-13T01:06:13.550483+02:00"
+    "expires_date": "2026-12-16T22:49:03.797708+00:00",
+    "scan_date": "2026-12-14T00:49:22.462468+02:00"
   }
 ]

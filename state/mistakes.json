@@ -87,6 +87,12 @@
         "reason": "open_pool_onsite_or_restricted",
         "date": "2026-11-30T20:08:32.882988+00:00"
       }
+    ],
+    "Qatar Airways": [
+      {
+        "reason": "ai_poor_fit",
+        "date": "2026-12-13T22:49:02.950508+00:00"
+      }
     ]
   },
   "domains": {
@@ -98,7 +104,7 @@
     ]
   },
   "categories": {
-    "Arabic Translation": 10,
+    "Arabic Translation": 11,
     "Translation (any pair)": 5,
     "Language Services (company)": 1,
     "Admin": 1
@@ -178,7 +184,12 @@
       "title": "Field Interpreter (Arabic), P3 (Temporary Job Opening)",
       "reason": "open_pool_onsite_or_restricted",
       "date": "2026-11-28T16:07:44.386429+00:00"
+    },
+    {
+      "title": "Translations Officer",
+      "reason": "ai_poor_fit",
+      "date": "2026-12-13T22:49:02.950531+00:00"
     }
   ],
-  "updated": "2026-11-30T20:08:32.883013+00:00"
+  "updated": "2026-12-13T22:49:02.950536+00:00"
 }

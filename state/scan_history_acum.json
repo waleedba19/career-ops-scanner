@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-09-22T13:47:23.458778+00:00",
-    "matched_count": 0,
-    "all_count": 6461,
-    "jobs": []
-  },
-  {
     "date": "2026-09-22T14:02:53.761553+00:00",
     "matched_count": 0,
     "all_count": 6481,
@@ -1468,6 +1462,29 @@
         "company": "UNSMIL - United Nations Support Mission in Libya",
         "url": "https://www.impactpool.org/jobs/1252421",
         "score": 95,
+        "category": "Arabic Translation",
+        "source": "impactpool"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15T03:28:51.313061+00:00",
+    "matched_count": 2,
+    "all_count": 6832,
+    "jobs": [
+      {
+        "title": "Arabic language Translator cum Project Assistant",
+        "company": "Falconics Car Rental",
+        "url": "https://ae.linkedin.com/jobs/view/arabic-language-translator-cum-project-assistant-at-falconics-car-rental-4499976828",
+        "score": 92,
+        "category": "Translation (any pair)",
+        "source": "linkedin"
+      },
+      {
+        "title": "Job is closed:",
+        "company": "Interpreter/Associate Translation Officer: Dinka - Arabic - English",
+        "url": "https://www.impactpool.org/jobs/1250707",
+        "score": 77,
         "category": "Arabic Translation",
         "source": "impactpool"
       }

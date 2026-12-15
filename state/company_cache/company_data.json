@@ -131,5 +131,17 @@
     "red_flags": [],
     "positive_signals": [],
     "last_updated": "2026-12-12T23:06:05.741601+00:00"
+  },
+  "Falconics Car Rental": {
+    "name": "Falconics Car Rental",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-15T03:28:33.834966+00:00"
   }
 }

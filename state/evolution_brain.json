@@ -1,21 +1,12 @@
 {
-  "total_scans": 269,
+  "total_scans": 270,
   "total_matches": 440,
-  "streak_days": 6,
-  "last_scan_date": "2026-12-15",
-  "total_jobs_scanned": 1186688,
+  "streak_days": 7,
+  "last_scan_date": "2026-12-16",
+  "total_jobs_scanned": 1193481,
   "best_day_matches": 34,
   "best_day_date": "2026-09-18",
   "daily_history": [
-    {
-      "date": "2026-09-23",
-      "total_fetched": 6517,
-      "matches": 1,
-      "old_verified": 0,
-      "near_misses": 0,
-      "sources": 32,
-      "fresh_count": 68
-    },
     {
       "date": "2026-09-23",
       "total_fetched": 6457,
@@ -816,6 +807,15 @@
       "near_misses": 1,
       "sources": 26,
       "fresh_count": 426
+    },
+    {
+      "date": "2026-12-16",
+      "total_fetched": 6793,
+      "matches": 0,
+      "old_verified": 0,
+      "near_misses": 6,
+      "sources": 25,
+      "fresh_count": 422
     }
   ],
   "category_trends": {

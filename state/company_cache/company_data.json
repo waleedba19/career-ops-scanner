@@ -2,16 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "IOM - International Organization for Migration": {
-    "name": "IOM - International Organization for Migration",
-    "legitimacy_score": 50,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [],
-    "last_updated": "2026-11-15T14:43:00.672481+00:00"
-  },
   "Amentum": {
     "name": "Amentum",
     "legitimacy_score": 60,

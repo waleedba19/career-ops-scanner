@@ -2,30 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Amentum": {
-    "name": "Amentum",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-17T16:55:22.041375+00:00"
-  },
-  "Solid Future HR Consulting": {
-    "name": "Solid Future HR Consulting",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-17T16:55:22.041903+00:00"
-  },
   "Officer, Arabic Translation": {
     "name": "Officer, Arabic Translation",
     "legitimacy_score": 50,
@@ -133,5 +109,15 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-15T03:28:33.834966+00:00"
+  },
+  "Interpreter (Arabic)": {
+    "name": "Interpreter (Arabic)",
+    "legitimacy_score": 50,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [],
+    "last_updated": "2026-12-18T13:49:33.310656+00:00"
   }
 }

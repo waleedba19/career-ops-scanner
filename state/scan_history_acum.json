@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-09-22T15:16:30.022756+00:00",
-    "matched_count": 0,
-    "all_count": 6401,
-    "jobs": []
-  },
-  {
     "date": "2026-09-22T15:24:44.390380+00:00",
     "matched_count": 0,
     "all_count": 6480,
@@ -1494,6 +1488,21 @@
         "company": "Interpreter (Arabic)",
         "url": "https://www.impactpool.org/jobs/1254432",
         "score": 87,
+        "category": "Arabic Translation",
+        "source": "impactpool"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19T13:10:06.766783+00:00",
+    "matched_count": 1,
+    "all_count": 6849,
+    "jobs": [
+      {
+        "title": "New job:",
+        "company": "TRANSLATOR, ARABIC",
+        "url": "https://www.impactpool.org/jobs/1254801",
+        "score": 75,
         "category": "Arabic Translation",
         "source": "impactpool"
       }

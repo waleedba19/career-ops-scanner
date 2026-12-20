@@ -93,6 +93,18 @@
         "reason": "ai_poor_fit",
         "date": "2026-12-13T22:49:02.950508+00:00"
       }
+    ],
+    "IOM - International Organization for Migration": [
+      {
+        "reason": "open_pool_onsite_or_restricted",
+        "date": "2026-12-20T13:15:00.878985+00:00"
+      }
+    ],
+    "UNSMIL - United Nations Support Mission in Libya": [
+      {
+        "reason": "ai_poor_fit",
+        "date": "2026-12-20T13:15:20.171520+00:00"
+      }
     ]
   },
   "domains": {
@@ -104,7 +116,7 @@
     ]
   },
   "categories": {
-    "Arabic Translation": 11,
+    "Arabic Translation": 13,
     "Translation (any pair)": 5,
     "Language Services (company)": 1,
     "Admin": 1
@@ -189,7 +201,17 @@
       "title": "Translations Officer",
       "reason": "ai_poor_fit",
       "date": "2026-12-13T22:49:02.950531+00:00"
+    },
+    {
+      "title": "Interpreter (Arabic)",
+      "reason": "open_pool_onsite_or_restricted",
+      "date": "2026-12-20T13:15:00.879009+00:00"
+    },
+    {
+      "title": "TRANSLATOR, ARABIC",
+      "reason": "ai_poor_fit",
+      "date": "2026-12-20T13:15:20.171541+00:00"
     }
   ],
-  "updated": "2026-12-13T22:49:02.950536+00:00"
+  "updated": "2026-12-20T13:15:20.171546+00:00"
 }

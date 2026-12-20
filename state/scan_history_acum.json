@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-09-22T15:24:44.390380+00:00",
-    "matched_count": 0,
-    "all_count": 6480,
-    "jobs": []
-  },
-  {
     "date": "2026-09-22T15:46:39.351158+00:00",
     "matched_count": 0,
     "all_count": 6419,
@@ -1507,5 +1501,11 @@
         "source": "impactpool"
       }
     ]
+  },
+  {
+    "date": "2026-12-20T13:15:41.453320+00:00",
+    "matched_count": 0,
+    "all_count": 6825,
+    "jobs": []
   }
 ]

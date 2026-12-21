@@ -98,12 +98,20 @@
       {
         "reason": "open_pool_onsite_or_restricted",
         "date": "2026-12-20T13:15:00.878985+00:00"
+      },
+      {
+        "reason": "ai_poor_fit",
+        "date": "2026-12-21T16:51:13.030169+00:00"
       }
     ],
     "UNSMIL - United Nations Support Mission in Libya": [
       {
         "reason": "ai_poor_fit",
         "date": "2026-12-20T13:15:20.171520+00:00"
+      },
+      {
+        "reason": "open_pool_onsite_or_restricted",
+        "date": "2026-12-21T16:50:56.362033+00:00"
       }
     ]
   },
@@ -116,7 +124,7 @@
     ]
   },
   "categories": {
-    "Arabic Translation": 13,
+    "Arabic Translation": 15,
     "Translation (any pair)": 5,
     "Language Services (company)": 1,
     "Admin": 1
@@ -213,5 +221,5 @@
       "date": "2026-12-20T13:15:20.171541+00:00"
     }
   ],
-  "updated": "2026-12-20T13:15:20.171546+00:00"
+  "updated": "2026-12-21T16:51:13.030186+00:00"
 }

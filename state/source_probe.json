@@ -1,6 +1,6 @@
 {
  "meta": {
-  "ran_at": "2026-12-14 19:54 UTC",
+  "ran_at": "2026-12-21 11:01 UTC",
   "where": "github-actions",
   "concurrency": 6,
   "timeout": 15
@@ -15,14 +15,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 198,
-   "items": 12,
+   "latency_ms": 79,
+   "items": 13,
    "sample": [
-    "Remote Office Assistant",
-    "Customer Service Representative",
-    "Inside Sales Contractor"
+    "Senior React Full-stack Developer",
+    "Relentlessly Curious Payments Operations Specialist",
+    "Tech Lead Full-Stack Rails Engineer"
    ],
-   "detail": "242748 bytes, application/json",
+   "detail": "235630 bytes, application/json",
    "url": "https://remotive.com/api/remote-jobs?limit=20"
   },
   {
@@ -34,14 +34,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 284,
-   "items": 20,
+   "latency_ms": 258,
+   "items": 14,
    "sample": [
-    "Product Manager - Administration & Governance",
-    "Software Engineer - AI Tooling Infrastructure",
-    "Software Engineer - Turso"
+    "Account Director",
+    "Conceptual Copywriter",
+    "Senior Engineering Manager"
    ],
-   "detail": "158612 bytes, application/json",
+   "detail": "93269 bytes, application/json",
    "url": "https://jobicy.com/api/v2/remote-jobs?count=20&geo=anywhere"
   },
   {
@@ -53,14 +53,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 627,
-   "items": 100,
+   "latency_ms": 409,
+   "items": 99,
    "sample": [
-    "Regional Sales Director - Commercial, New York",
-    "Staff Backend Engineer, Unified Search and Query API",
-    "Senior Backend Engineer, GitLab Orbit"
+    "Nexthink Experience Delivery Lead",
+    "Procurement Excellence and AI Lead",
+    "Sr. Manager, Transformation"
    ],
-   "detail": "813401 bytes, application/json",
+   "detail": "880463 bytes, application/json",
    "url": "https://remoteok.com/api"
   },
   {
@@ -72,14 +72,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 64,
+   "latency_ms": 85,
    "items": 100,
    "sample": [
-    "Formidable: General Counsel",
-    "Acera: DeFi Trader",
-    "Contra: Copy Writer"
+    "garden3d: Motion Designer",
+    "Code4AI: Python Coding AI Trainer",
+    "Grouse Software Labs Inc: Part Time: Growth &amp; Marketing Manager"
    ],
-   "detail": "950884 bytes, application/rss+xml",
+   "detail": "918934 bytes, application/rss+xml",
    "url": "https://weworkremotely.com/remote-jobs.rss"
   },
   {
@@ -91,14 +91,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 185,
+   "latency_ms": 101,
    "items": 20,
    "sample": [
-    "Senior Construction Supervisor (Open to Remote) (Minneapolis, Minnesota, Country",
-    "Inbound Sales Development Representative | Brazil",
-    "Employee Referral Program (Internal Referral Only)"
+    "Commercial Marketing Specialist - Americas AVS & NBD",
+    "Talent Specialist",
+    "Senior Observability Architect | Netherlands | Remote"
    ],
-   "detail": "120718 bytes, application/json",
+   "detail": "133754 bytes, application/json",
    "url": "https://himalayas.app/jobs/api?limit=20"
   },
   {
@@ -110,14 +110,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 472,
+   "latency_ms": 134,
    "items": 300,
    "sample": [
-    "Chief of Staff",
-    "UAV System Engineer - Data Operations (All genders)",
-    "(Senior) Robotics Software Engineer (All genders)"
+    "Founding Account Executive (DACH)",
+    "Ärztin / Arzt in Weiterbildung für Allgemeinmedizin (m/w/d)",
+    "Verkaufsberater:in im Aussendienst – Krantechnik & Materialumschlag"
    ],
-   "detail": "2266557 bytes, application/json",
+   "detail": "2371659 bytes, application/json",
    "url": "https://www.arbeitnow.com/api/job-board-api"
   },
   {
@@ -129,14 +129,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 14,
+   "latency_ms": 80,
    "items": 20,
    "sample": [
-    "Automotive Business Rebrand",
-    "Website or App Development",
-    "Customer Support and Order Assistant"
+    "Natural Full-Property Landscape Design",
+    "Classic Oil-Painting Family Portrait",
+    "BDM - ERP &amp; Software Development Projects"
    ],
-   "detail": "81657 bytes, text/xml",
+   "detail": "77231 bytes, text/xml",
    "url": "https://www.freelancer.com/rss.xml"
   },
   {
@@ -148,14 +148,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 21,
-   "items": 12,
+   "latency_ms": 15,
+   "items": 13,
    "sample": [
-    "Remote Office Assistant",
-    "Customer Service Representative",
-    "Inside Sales Contractor"
+    "Senior React Full-stack Developer",
+    "Relentlessly Curious Payments Operations Specialist",
+    "Tech Lead Full-Stack Rails Engineer"
    ],
-   "detail": "242748 bytes, application/json",
+   "detail": "235630 bytes, application/json",
    "url": "https://remotive.com/api/remote-jobs?search=translator&limit=50"
   },
   {
@@ -167,14 +167,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 17,
-   "items": 12,
+   "latency_ms": 27,
+   "items": 13,
    "sample": [
-    "Remote Office Assistant",
-    "Customer Service Representative",
-    "Inside Sales Contractor"
+    "Senior React Full-stack Developer",
+    "Relentlessly Curious Payments Operations Specialist",
+    "Tech Lead Full-Stack Rails Engineer"
    ],
-   "detail": "242748 bytes, application/json",
+   "detail": "235630 bytes, application/json",
    "url": "https://remotive.com/api/remote-jobs?search=teacher&limit=50"
   },
   {
@@ -186,14 +186,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 12,
-   "items": 12,
+   "latency_ms": 138,
+   "items": 13,
    "sample": [
-    "Remote Office Assistant",
-    "Customer Service Representative",
-    "Inside Sales Contractor"
+    "Senior React Full-stack Developer",
+    "Relentlessly Curious Payments Operations Specialist",
+    "Tech Lead Full-Stack Rails Engineer"
    ],
-   "detail": "242748 bytes, application/json",
+   "detail": "235630 bytes, application/json",
    "url": "https://remotive.com/api/remote-jobs?search=writer&limit=50"
   },
   {
@@ -205,14 +205,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 294,
-   "items": 50,
+   "latency_ms": 255,
+   "items": 36,
    "sample": [
-    "Marketing Demand Generation Manager, Europe",
-    "Head of Risk",
-    "English to Portuguese (Brazil) Linguist for Patent"
+    "Alpheratz Project - Valencia (Spain) Translation Quality Rater",
+    "Alpheratz Project - Polish (Poland) Translation Quality Rater",
+    "Alpheratz Project - Galician (Spain) Translation Quality Rater"
    ],
-   "detail": "326519 bytes, application/json",
+   "detail": "215751 bytes, application/json",
    "url": "https://jobicy.com/api/v2/remote-jobs?count=50&tag=translation"
   },
   {
@@ -224,14 +224,14 @@
    "suggested_tier": 2,
    "status": "ok",
    "http": 200,
-   "latency_ms": 557,
-   "items": 23,
+   "latency_ms": 366,
+   "items": 24,
    "sample": [
-    "Content Marketer",
-    "Business Operations & Admin Coordinator",
-    "Senior Software Developer"
+    "Senior Recruiter",
+    "Firearms and Ammunition Specialist",
+    "Head of Marketing & Communications"
    ],
-   "detail": "161887 bytes, application/json",
+   "detail": "189724 bytes, application/json",
    "url": "https://remoteok.com/api?tag=writing"
   },
   {
@@ -243,14 +243,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 38,
-   "items": 412,
+   "latency_ms": 37,
+   "items": 395,
    "sample": [
-    "Formidable: General Counsel",
-    "Acera: DeFi Trader",
-    "Contra: Copy Writer"
+    "Code4AI: Python Coding AI Trainer",
+    "Oasis Marketing Solutions: Healthcare Sales Specialist",
+    "Acera: DeFi Trader"
    ],
-   "detail": "4139514 bytes, application/rss+xml",
+   "detail": "3813392 bytes, application/rss+xml",
    "url": "https://weworkremotely.com/categories/all-other-remote-jobs.rss"
   },
   {
@@ -262,14 +262,14 @@
    "suggested_tier": 2,
    "status": "ok",
    "http": 200,
-   "latency_ms": 73,
+   "latency_ms": 235,
    "items": 38,
    "sample": [
-    "Senior Magento Developer",
-    "Senior Vue Developer",
-    "Senior C++ Developer"
+    "Relentlessly Curious Payments Operations Specialist",
+    "Protocol Review Specialist",
+    "Appointment Setting Representative"
    ],
-   "detail": "197095 bytes, application/json",
+   "detail": "215813 bytes, application/json",
    "url": "https://www.workingnomads.com/api/exposed_jobs/"
   },
   {
@@ -281,14 +281,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 137,
-   "items": 820,
+   "latency_ms": 404,
+   "items": 817,
    "sample": [
     "3D Modeling & Python Specialist - Freelance AI Trainer Project",
     "Accounting Specialist - Freelance AI Trainer Project",
     "Actuarial Science Specialist - Freelance AI Trainer Project"
    ],
-   "detail": "3505329 bytes, application/json",
+   "detail": "3492432 bytes, application/json",
    "url": "https://boards-api.greenhouse.io/v1/boards/agency/jobs?content=true"
   },
   {
@@ -300,14 +300,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 51,
-   "items": 15,
+   "latency_ms": 97,
+   "items": 14,
    "sample": [
     "Cyber Security Intern (contract) ",
     "Director of Marketing",
     "Forward Deployed Engineer, Enterprise Accounts"
    ],
-   "detail": "216635 bytes, application/json",
+   "detail": "199348 bytes, application/json",
    "url": "https://boards-api.greenhouse.io/v1/boards/labelbox/jobs?content=true"
   },
   {
@@ -319,7 +319,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 28,
+   "latency_ms": 52,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -334,7 +334,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 26,
+   "latency_ms": 54,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -349,7 +349,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 39,
+   "latency_ms": 63,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -364,7 +364,7 @@
    "suggested_tier": 2,
    "status": "empty",
    "http": 200,
-   "latency_ms": 30,
+   "latency_ms": 33,
    "items": 0,
    "sample": [],
    "detail": "28 bytes, application/json",
@@ -379,14 +379,14 @@
    "suggested_tier": 2,
    "status": "ok",
    "http": 200,
-   "latency_ms": 52,
-   "items": 100,
+   "latency_ms": 32,
+   "items": 95,
    "sample": [
+    "Security Engineer",
     "Strategic Project Lead",
-    "Strategic Projects Lead, Deeptune",
-    "Administrative Generalist"
+    "Strategic Projects Lead, Deeptune"
    ],
-   "detail": "1535768 bytes, application/json",
+   "detail": "1471729 bytes, application/json",
    "url": "https://api.ashbyhq.com/posting-api/job-board/mercor"
   },
   {
@@ -398,7 +398,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 31,
+   "latency_ms": 41,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -413,7 +413,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 21,
+   "latency_ms": 12,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -428,7 +428,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 42,
+   "latency_ms": 35,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -443,14 +443,14 @@
    "suggested_tier": 2,
    "status": "ok",
    "http": 200,
-   "latency_ms": 30,
-   "items": 30,
+   "latency_ms": 69,
+   "items": 27,
    "sample": [
     "AI Engagement Lead",
     "AI Engagement Lead (Enterprise AI Daniel)",
     "Associate Research Partner, Frontier AI"
    ],
-   "detail": "505346 bytes, application/json",
+   "detail": "452542 bytes, application/json",
    "url": "https://boards-api.greenhouse.io/v1/boards/turing/jobs?content=true"
   },
   {
@@ -462,7 +462,7 @@
    "suggested_tier": 1,
    "status": "empty",
    "http": 200,
-   "latency_ms": 56,
+   "latency_ms": 120,
    "items": 0,
    "sample": [],
    "detail": "46 bytes, application/json",
@@ -477,7 +477,7 @@
    "suggested_tier": 2,
    "status": "empty",
    "http": 200,
-   "latency_ms": 74,
+   "latency_ms": 104,
    "items": 0,
    "sample": [],
    "detail": "53 bytes, application/json",
@@ -492,7 +492,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 24,
+   "latency_ms": 46,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -507,7 +507,7 @@
    "suggested_tier": 2,
    "status": "empty",
    "http": 200,
-   "latency_ms": 53,
+   "latency_ms": 79,
    "items": 0,
    "sample": [],
    "detail": "46 bytes, application/json",
@@ -522,7 +522,7 @@
    "suggested_tier": 3,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 21,
+   "latency_ms": 74,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -537,7 +537,7 @@
    "suggested_tier": 2,
    "status": "empty",
    "http": 200,
-   "latency_ms": 151,
+   "latency_ms": 221,
    "items": 0,
    "sample": [],
    "detail": "52 bytes, application/json",
@@ -552,7 +552,7 @@
    "suggested_tier": 2,
    "status": "empty",
    "http": 200,
-   "latency_ms": 164,
+   "latency_ms": 182,
    "items": 0,
    "sample": [],
    "detail": "52 bytes, application/json",
@@ -567,7 +567,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 1341,
+   "latency_ms": 409,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -582,7 +582,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 24,
+   "latency_ms": 72,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -597,7 +597,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 26,
+   "latency_ms": 47,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -612,7 +612,7 @@
    "suggested_tier": 3,
    "status": "ok",
    "http": 200,
-   "latency_ms": 67,
+   "latency_ms": 145,
    "items": 153,
    "sample": [
     "Software EngineerCodingUp to $150+ / hr312 hired recently",
@@ -631,7 +631,7 @@
    "suggested_tier": 1,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 284,
+   "latency_ms": 346,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -646,7 +646,7 @@
    "suggested_tier": 1,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 23,
+   "latency_ms": 44,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -661,7 +661,7 @@
    "suggested_tier": 1,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 488,
+   "latency_ms": 256,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -676,7 +676,7 @@
    "suggested_tier": 1,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 11,
+   "latency_ms": 93,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -691,7 +691,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 26,
+   "latency_ms": 40,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -706,7 +706,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 24,
+   "latency_ms": 44,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -721,7 +721,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 266,
+   "latency_ms": 1697,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -736,7 +736,7 @@
    "suggested_tier": 1,
    "status": "empty",
    "http": 200,
-   "latency_ms": 148,
+   "latency_ms": 157,
    "items": 0,
    "sample": [],
    "detail": "52 bytes, application/json",
@@ -751,14 +751,14 @@
    "suggested_tier": 2,
    "status": "ok",
    "http": 200,
-   "latency_ms": 182,
-   "items": 29,
+   "latency_ms": 274,
+   "items": 31,
    "sample": [
-    "Audio Director",
-    "Rendering Engineer",
-    "シニア3D背景アーティスト"
+    "Art Director ",
+    "Account Manager - Japan ",
+    "Audio Director"
    ],
-   "detail": "45210 bytes, application/json",
+   "detail": "47802 bytes, application/json",
    "url": "https://api.smartrecruiters.com/v1/companies/KeywordsStudios/postings"
   },
   {
@@ -770,7 +770,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 24,
+   "latency_ms": 44,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -785,7 +785,7 @@
    "suggested_tier": 2,
    "status": "ok",
    "http": 200,
-   "latency_ms": 174,
+   "latency_ms": 206,
    "items": 18,
    "sample": [
     "Account Manager - Client Services",
@@ -804,7 +804,7 @@
    "suggested_tier": 3,
    "status": "empty",
    "http": 200,
-   "latency_ms": 61,
+   "latency_ms": 177,
    "items": 0,
    "sample": [],
    "detail": "5576 bytes, text/html",
@@ -819,7 +819,7 @@
    "suggested_tier": 2,
    "status": "empty",
    "http": 200,
-   "latency_ms": 155,
+   "latency_ms": 168,
    "items": 0,
    "sample": [],
    "detail": "52 bytes, application/json",
@@ -834,7 +834,7 @@
    "suggested_tier": 3,
    "status": "error",
    "http": 0,
-   "latency_ms": 146,
+   "latency_ms": 129,
    "items": 0,
    "sample": [],
    "detail": "ClientResponseError: 400, message='Got more than 8190 bytes when reading: b\"default-src \\'self\\' \\'unsafe-inlin",
@@ -849,7 +849,7 @@
    "suggested_tier": 2,
    "status": "empty",
    "http": 200,
-   "latency_ms": 159,
+   "latency_ms": 158,
    "items": 0,
    "sample": [],
    "detail": "52 bytes, application/json",
@@ -864,7 +864,7 @@
    "suggested_tier": 3,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 41,
+   "latency_ms": 60,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -879,7 +879,7 @@
    "suggested_tier": 3,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 61,
+   "latency_ms": 42,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -894,7 +894,7 @@
    "suggested_tier": 3,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 39,
+   "latency_ms": 48,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -909,7 +909,7 @@
    "suggested_tier": 3,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 44,
+   "latency_ms": 70,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -924,7 +924,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 45,
+   "latency_ms": 84,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -939,7 +939,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 28,
+   "latency_ms": 42,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -954,7 +954,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 34,
+   "latency_ms": 73,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -969,14 +969,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 116,
+   "latency_ms": 331,
    "items": 5,
    "sample": [
     "07\nCareers",
     "Open on LinkedIn",
     "View all open positions"
    ],
-   "detail": "66977 bytes, text/html",
+   "detail": "66927 bytes, text/html",
    "url": "https://www.tarjama.com/careers/"
   },
   {
@@ -988,7 +988,7 @@
    "suggested_tier": 3,
    "status": "ok",
    "http": 200,
-   "latency_ms": 304,
+   "latency_ms": 521,
    "items": 2,
    "sample": [
     "العربية",
@@ -1004,12 +1004,12 @@
    "adapter": "html",
    "confidence": "guess",
    "suggested_tier": 3,
-   "status": "error",
-   "http": 0,
-   "latency_ms": 15880,
+   "status": "empty",
+   "http": 200,
+   "latency_ms": 2649,
    "items": 0,
    "sample": [],
-   "detail": "timeout >15s",
+   "detail": "133428 bytes, text/html",
    "url": "https://www.saudisoft.com/careers/"
   },
   {
@@ -1019,12 +1019,12 @@
    "adapter": "html",
    "confidence": "guess",
    "suggested_tier": 3,
-   "status": "blocked",
-   "http": 202,
-   "latency_ms": 203,
+   "status": "error",
+   "http": 0,
+   "latency_ms": 448,
    "items": 0,
    "sample": [],
-   "detail": "HTTP 202 + challenge page",
+   "detail": "ServerDisconnectedError: Server disconnected",
    "url": "https://www.future-group.com/careers/"
   },
   {
@@ -1036,7 +1036,7 @@
    "suggested_tier": 1,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 23,
+   "latency_ms": 51,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1051,7 +1051,7 @@
    "suggested_tier": 1,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 66,
+   "latency_ms": 64,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1066,7 +1066,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 25,
+   "latency_ms": 47,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1081,7 +1081,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 285,
+   "latency_ms": 424,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1096,7 +1096,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 25,
+   "latency_ms": 54,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1111,7 +1111,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 118,
+   "latency_ms": 530,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1126,7 +1126,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 275,
+   "latency_ms": 364,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1141,7 +1141,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 18,
+   "latency_ms": 103,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1156,7 +1156,7 @@
    "suggested_tier": 1,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 29,
+   "latency_ms": 57,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1171,7 +1171,7 @@
    "suggested_tier": 1,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 70,
+   "latency_ms": 64,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1186,7 +1186,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 119,
+   "latency_ms": 477,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1201,7 +1201,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 34,
+   "latency_ms": 40,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1216,7 +1216,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 23,
+   "latency_ms": 42,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1231,7 +1231,7 @@
    "suggested_tier": 3,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 28,
+   "latency_ms": 51,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1246,10 +1246,10 @@
    "suggested_tier": 1,
    "status": "empty",
    "http": 200,
-   "latency_ms": 2444,
+   "latency_ms": 439,
    "items": 0,
    "sample": [],
-   "detail": "166618 bytes, text/html",
+   "detail": "169512 bytes, text/html",
    "url": "https://www.nagwa.com/en/careers/"
   },
   {
@@ -1261,7 +1261,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 45,
+   "latency_ms": 83,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1276,7 +1276,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 78,
+   "latency_ms": 67,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1291,7 +1291,7 @@
    "suggested_tier": 3,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 190,
+   "latency_ms": 572,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1304,12 +1304,12 @@
    "adapter": "html",
    "confidence": "guess",
    "suggested_tier": 3,
-   "status": "empty",
-   "http": 200,
-   "latency_ms": 40,
+   "status": "not_found",
+   "http": 404,
+   "latency_ms": 1774,
    "items": 0,
    "sample": [],
-   "detail": "220903 bytes, text/html",
+   "detail": "HTTP 404",
    "url": "https://www.almentor.net/careers"
   },
   {
@@ -1321,7 +1321,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 94,
+   "latency_ms": 65,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1336,7 +1336,7 @@
    "suggested_tier": 2,
    "status": "ok",
    "http": 200,
-   "latency_ms": 57,
+   "latency_ms": 312,
    "items": 6,
    "sample": [
     "Community & Support Intern - UAE Nationals",
@@ -1355,7 +1355,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 108,
+   "latency_ms": 221,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1370,7 +1370,7 @@
    "suggested_tier": 3,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 606,
+   "latency_ms": 226,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1385,7 +1385,7 @@
    "suggested_tier": 3,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 34,
+   "latency_ms": 47,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1498,7 +1498,7 @@
    "suggested_tier": 3,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 46,
+   "latency_ms": 116,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -1511,12 +1511,16 @@
    "adapter": "linkedin_guest",
    "confidence": "confirmed",
    "suggested_tier": 1,
-   "status": "blocked",
-   "http": 429,
-   "latency_ms": 64,
-   "items": 0,
-   "sample": [],
-   "detail": "HTTP 429",
+   "status": "ok",
+   "http": 200,
+   "latency_ms": 253,
+   "items": 10,
+   "sample": [
+    "Penerjemah Mandarin",
+    "Trilingual Translator &amp; Interpreter Specialist (Russian/Kazakh &amp; Vietnamese &amp; English)",
+    "Brazilian Portuguese Translator"
+   ],
+   "detail": "29764 bytes, text/html",
    "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=arabic%20translator&location=Worldwide&f_WT=2&f_TPR=r86400&start=0"
   },
   {
@@ -1526,16 +1530,12 @@
    "adapter": "linkedin_guest",
    "confidence": "confirmed",
    "suggested_tier": 1,
-   "status": "ok",
-   "http": 200,
-   "latency_ms": 432,
-   "items": 10,
-   "sample": [
-    "Arabic Linguist",
-    "Traducteur / Producteur de contenus en langue arabe (h/f)",
-    "Experte/Expertin (m/w/d) für die Informationsgewinnung mittels OSINT mit sehr guten Kenntnissen in Arabisch"
-   ],
-   "detail": "31408 bytes, text/html",
+   "status": "blocked",
+   "http": 429,
+   "latency_ms": 60,
+   "items": 0,
+   "sample": [],
+   "detail": "HTTP 429",
    "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=arabic%20linguist&location=Worldwide&f_WT=2&f_TPR=r86400&start=0"
   },
   {
@@ -1545,16 +1545,12 @@
    "adapter": "linkedin_guest",
    "confidence": "confirmed",
    "suggested_tier": 2,
-   "status": "ok",
-   "http": 200,
-   "latency_ms": 472,
-   "items": 10,
-   "sample": [
-    "Document Review Specialist - 3rd Shift",
-    "Remote Proofreader",
-    "Credit Marketing &amp; Communications – Copy Editor, Content – Toronto"
-   ],
-   "detail": "30329 bytes, text/html",
+   "status": "blocked",
+   "http": 429,
+   "latency_ms": 97,
+   "items": 0,
+   "sample": [],
+   "detail": "HTTP 429",
    "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=proofreader%20editor&location=Worldwide&f_WT=2&f_TPR=r86400&start=0"
   },
   {
@@ -1566,14 +1562,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 136,
+   "latency_ms": 122,
    "items": 20,
    "sample": [
-    "AVEVA E3D Tank Farm Modeling",
-    "Legal Translation of Will",
-    "Literal French Book Translation Needed"
+    "Polish Hebrew-English Educational Book",
+    "Vietnamese to English Translator Required -- 89193",
+    "English Spanish Marketing Translation"
    ],
-   "detail": "49667 bytes, application/json",
+   "detail": "72695 bytes, application/json",
    "url": "https://www.freelancer.com/api/projects/0.1/projects/active/?query=arabic%20translation&limit=20&compact=true&full_description=false"
   },
   {
@@ -1585,14 +1581,14 @@
    "suggested_tier": 2,
    "status": "ok",
    "http": 200,
-   "latency_ms": 119,
+   "latency_ms": 111,
    "items": 20,
    "sample": [
-    "Creative Content Strategist & Reels Editor – Monthly Retainer",
-    "Build Monday.com Media Workflow",
-    "Creative Marketing & Content Executive"
+    "Scandinavian Brand Design & 3D Content",
+    "Clean YouTube Video Editing",
+    "Host Live TikTok Remote Indonesia"
    ],
-   "detail": "26414 bytes, application/json",
+   "detail": "26080 bytes, application/json",
    "url": "https://www.freelancer.com/api/projects/0.1/projects/active/?query=proofreading%20editing&limit=20&compact=true"
   },
   {
@@ -1604,12 +1600,12 @@
    "suggested_tier": 3,
    "status": "ok",
    "http": 200,
-   "latency_ms": 206,
+   "latency_ms": 349,
    "items": 1,
    "sample": [
     "Post Project"
    ],
-   "detail": "317751 bytes, text/html",
+   "detail": "335947 bytes, text/html",
    "url": "https://www.peopleperhour.com/freelance-jobs?q=arabic"
   },
   {
@@ -1621,7 +1617,7 @@
    "suggested_tier": 3,
    "status": "blocked",
    "http": 403,
-   "latency_ms": 28,
+   "latency_ms": 63,
    "items": 0,
    "sample": [],
    "detail": "HTTP 403",
@@ -1636,13 +1632,13 @@
    "suggested_tier": 3,
    "status": "ok",
    "http": 200,
-   "latency_ms": 373,
+   "latency_ms": 265,
    "items": 2,
    "sample": [
     "Freelance Jobs",
     "Writing &amp; Translation"
    ],
-   "detail": "133643 bytes, text/html",
+   "detail": "135033 bytes, text/html",
    "url": "https://www.workana.com/jobs?category=writing-translation&language=en"
   },
   {
@@ -1654,7 +1650,7 @@
    "suggested_tier": 3,
    "status": "blocked",
    "http": 429,
-   "latency_ms": 40,
+   "latency_ms": 99,
    "items": 0,
    "sample": [],
    "detail": "HTTP 429",
@@ -1669,14 +1665,14 @@
    "suggested_tier": 1,
    "status": "ok",
    "http": 200,
-   "latency_ms": 528,
-   "items": 504,
+   "latency_ms": 387,
+   "items": 581,
    "sample": [
     "Jobs",
     "Job Tracker",
     "Browse Job Categories"
    ],
-   "detail": "253272 bytes, text/html",
+   "detail": "298972 bytes, text/html",
    "url": "https://remowork.life/jobs/languages/arabic"
   },
   {
@@ -1686,12 +1682,12 @@
    "adapter": "rss",
    "confidence": "likely",
    "suggested_tier": 2,
-   "status": "blocked",
-   "http": 202,
-   "latency_ms": 611,
+   "status": "error",
+   "http": 520,
+   "latency_ms": 444,
    "items": 0,
    "sample": [],
-   "detail": "HTTP 202 + challenge page",
+   "detail": "HTTP 520",
    "url": "https://euremotejobs.com/?feed=job_feed"
   },
   {
@@ -1703,14 +1699,14 @@
    "suggested_tier": 2,
    "status": "ok",
    "http": 200,
-   "latency_ms": 623,
+   "latency_ms": 379,
    "items": 16,
    "sample": [
-    "Veterans Service Officer",
-    "VA Eligibility Specialist",
-    "Passport Specialist"
+    "Architectural &#038; Interior Visualization Specialist &#8211; AI Training",
+    "Architectural &#038; Interior Visualization Specialist &#8211; AI Training",
+    "Piping &#038; Instrumentation Diagram (P&#038;ID) Specialist"
    ],
-   "detail": "88626 bytes, application/rss+xml",
+   "detail": "89673 bytes, application/rss+xml",
    "url": "https://www.remotejobleads.com/feed/"
   },
   {
@@ -1722,7 +1718,7 @@
    "suggested_tier": 3,
    "status": "error",
    "http": 0,
-   "latency_ms": 15316,
+   "latency_ms": 15811,
    "items": 0,
    "sample": [],
    "detail": "timeout >15s",
@@ -1737,13 +1733,13 @@
    "suggested_tier": 3,
    "status": "ok",
    "http": 200,
-   "latency_ms": 117,
+   "latency_ms": 110,
    "items": 2,
    "sample": [
     "Search jobs by job title",
     "Job application tracker"
    ],
-   "detail": "282795 bytes, text/html",
+   "detail": "266858 bytes, text/html",
    "url": "https://dailyremote.com/remote-jobs"
   },
   {
@@ -1755,7 +1751,7 @@
    "suggested_tier": 3,
    "status": "blocked",
    "http": 403,
-   "latency_ms": 21,
+   "latency_ms": 55,
    "items": 0,
    "sample": [],
    "detail": "HTTP 403 + challenge page",
@@ -1770,10 +1766,10 @@
    "suggested_tier": 3,
    "status": "empty",
    "http": 200,
-   "latency_ms": 509,
+   "latency_ms": 281,
    "items": 0,
    "sample": [],
-   "detail": "79792 bytes, text/html",
+   "detail": "214005 bytes, text/html",
    "url": "https://dynamitejobs.com/remote-jobs"
   },
   {
@@ -1785,7 +1781,7 @@
    "suggested_tier": 3,
    "status": "blocked",
    "http": 403,
-   "latency_ms": 664,
+   "latency_ms": 488,
    "items": 0,
    "sample": [],
    "detail": "HTTP 403",
@@ -1800,14 +1796,14 @@
    "suggested_tier": 2,
    "status": "ok",
    "http": 200,
-   "latency_ms": 1719,
-   "items": 16364,
+   "latency_ms": 1756,
+   "items": 18827,
    "sample": [
-    "Lead Energy Trading & Risk Architect 12 month FTC",
-    "Salesforce Technical Lead - 6 month FTC",
-    "CUSTOMER SUPPORT ASSOCIATE"
+    "Sr. Product Manager, Mobile App",
+    "Senior Marketing Designer",
+    "Customer Care System"
    ],
-   "detail": "17943042 bytes, application/feed+json",
+   "detail": "20584755 bytes, application/feed+json",
    "url": "https://www.remote1stjobs.com/jobs.json"
   },
   {
@@ -1819,7 +1815,7 @@
    "suggested_tier": 1,
    "status": "blocked",
    "http": 403,
-   "latency_ms": 118,
+   "latency_ms": 62,
    "items": 0,
    "sample": [],
    "detail": "HTTP 403 + challenge page",
@@ -1832,12 +1828,12 @@
    "adapter": "html",
    "confidence": "guess",
    "suggested_tier": 2,
-   "status": "blocked",
-   "http": 403,
-   "latency_ms": 216,
+   "status": "empty",
+   "http": 200,
+   "latency_ms": 290,
    "items": 0,
    "sample": [],
-   "detail": "HTTP 403",
+   "detail": "0 bytes, text/html",
    "url": "https://www.translatorscafe.com/cafe/jobs.asp"
   },
   {
@@ -1849,7 +1845,7 @@
    "suggested_tier": 3,
    "status": "ok",
    "http": 200,
-   "latency_ms": 1517,
+   "latency_ms": 1929,
    "items": 2,
    "sample": [
     "Need More Linguistic Jobs?",
@@ -1867,10 +1863,10 @@
    "suggested_tier": 1,
    "status": "empty",
    "http": 200,
-   "latency_ms": 95,
+   "latency_ms": 170,
    "items": 0,
    "sample": [],
-   "detail": "394584 bytes, text/html",
+   "detail": "394680 bytes, text/html",
    "url": "https://gotranscript.com/translation-jobs"
   },
   {
@@ -1880,12 +1876,14 @@
    "adapter": "html",
    "confidence": "guess",
    "suggested_tier": 2,
-   "status": "blocked",
-   "http": 403,
-   "latency_ms": 95,
-   "items": 0,
-   "sample": [],
-   "detail": "HTTP 403 + challenge page",
+   "status": "ok",
+   "http": 200,
+   "latency_ms": 869,
+   "items": 1,
+   "sample": [
+    "Roster - Conference Interpreter, Geneva, Switzerland"
+   ],
+   "detail": "22164 bytes, text/html",
    "url": "https://unjobs.org/themes/translation"
   },
   {
@@ -1897,14 +1895,14 @@
    "suggested_tier": 2,
    "status": "ok",
    "http": 200,
-   "latency_ms": 680,
-   "items": 19,
+   "latency_ms": 787,
+   "items": 16,
    "sample": [
-    "Closing tomorrow:\nTRANSLATOR, ARABIC\n\n\nUNSMIL - United Nations Support Mission in Libya\n\n\n\nTripoli\n\nNO-C",
-    "Head of Arabic Language Department\n\n\nInterpol\n\n\n\nSingapore | Lyon\n\n3",
-    "Closing today:\nInterpreter (Arabic-French)\n\n\nIOM - International Organization for Migration\n\n\n\nRhodes\n\nUG - Ungraded"
+    "TRANSLATOR, ARABIC\n\n\nUNSMIL - United Nations Support Mission in Libya\n\n\n\nTripoli\n\nNO-C",
+    "Job is closed:\nHead of Arabic Language Department\n\n\nInterpol\n\n\n\nLyon | Singapore\n\n3",
+    "Interpreter (Arabic)\n\n\nIOM - International Organization for Migration\n\n\n\nAthens\n\nUG - Ungraded"
    ],
-   "detail": "121858 bytes, text/html",
+   "detail": "122146 bytes, text/html",
    "url": "https://www.impactpool.org/search?q=arabic"
   },
   {
@@ -1916,14 +1914,14 @@
    "suggested_tier": 3,
    "status": "ok",
    "http": 200,
-   "latency_ms": 1029,
-   "items": 193,
+   "latency_ms": 1097,
+   "items": 179,
    "sample": [
     "Openings",
     "Search",
-    "UNHCR - UN High Commissioner for Refugees"
+    "UNDP - United Nations Development Programme"
    ],
-   "detail": "91896 bytes, text/html",
+   "detail": "89249 bytes, text/html",
    "url": "https://untalent.org/jobs?q=arabic"
   },
   {
@@ -1935,7 +1933,7 @@
    "suggested_tier": 3,
    "status": "ok",
    "http": 200,
-   "latency_ms": 16,
+   "latency_ms": 162,
    "items": 4,
    "sample": [
     "Find a Job",
@@ -1954,7 +1952,7 @@
    "suggested_tier": 2,
    "status": "blocked",
    "http": 403,
-   "latency_ms": 149,
+   "latency_ms": 82,
    "items": 0,
    "sample": [],
    "detail": "HTTP 403 + challenge page",
@@ -1969,7 +1967,7 @@
    "suggested_tier": 2,
    "status": "error",
    "http": 0,
-   "latency_ms": 15182,
+   "latency_ms": 15998,
    "items": 0,
    "sample": [],
    "detail": "timeout >15s",
@@ -1984,7 +1982,7 @@
    "suggested_tier": 2,
    "status": "blocked",
    "http": 403,
-   "latency_ms": 59,
+   "latency_ms": 56,
    "items": 0,
    "sample": [],
    "detail": "HTTP 403 + challenge page",
@@ -1999,7 +1997,7 @@
    "suggested_tier": 3,
    "status": "blocked",
    "http": 403,
-   "latency_ms": 30,
+   "latency_ms": 71,
    "items": 0,
    "sample": [],
    "detail": "HTTP 403 + challenge page",
@@ -2012,16 +2010,12 @@
    "adapter": "html",
    "confidence": "guess",
    "suggested_tier": 3,
-   "status": "ok",
-   "http": 200,
-   "latency_ms": 342,
-   "items": 7,
-   "sample": [
-    "إدارة وظائفي",
-    "وظائف برواتب",
-    "صاحب عمل؟\n                                        صاحب عمل\n                                        الإعلان عن وظائف"
-   ],
-   "detail": "164065 bytes, text/html",
+   "status": "blocked",
+   "http": 403,
+   "latency_ms": 326,
+   "items": 0,
+   "sample": [],
+   "detail": "HTTP 403",
    "url": "https://www.tanqeeb.com/jobs/search?q=translator"
   },
   {
@@ -2033,14 +2027,14 @@
    "suggested_tier": 3,
    "status": "ok",
    "http": 200,
-   "latency_ms": 1309,
-   "items": 3,
+   "latency_ms": 1562,
+   "items": 4,
    "sample": [
-    "Jobs in Jordan (62)",
+    "Jobs in Jordan (59)",
     "Jobs in Saudi Arabia (7)",
-    "Jobs in UAE (1)"
+    "Jobs in UAE (5)"
    ],
-   "detail": "316207 bytes, text/html",
+   "detail": "297917 bytes, text/html",
    "url": "https://www.akhtaboot.com/en/jobs/search?q=translator"
   },
   {
@@ -2050,16 +2044,12 @@
    "adapter": "html",
    "confidence": "likely",
    "suggested_tier": 2,
-   "status": "ok",
-   "http": 200,
-   "latency_ms": 388,
-   "items": 9,
-   "sample": [
-    "مشاريع أعمال",
-    "مشاريع برمجة",
-    "مشاريع ذكاء اصطناعي"
-   ],
-   "detail": "163175 bytes, text/html",
+   "status": "empty",
+   "http": 202,
+   "latency_ms": 355,
+   "items": 0,
+   "sample": [],
+   "detail": "2387 bytes, text/html",
    "url": "https://mostaql.com/projects?category=writing-translation"
   },
   {
@@ -2071,7 +2061,7 @@
    "suggested_tier": 3,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 1498,
+   "latency_ms": 921,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -2086,14 +2076,14 @@
    "suggested_tier": 2,
    "status": "ok",
    "http": 200,
-   "latency_ms": 57,
+   "latency_ms": 61,
    "items": 7,
    "sample": [
     "Jobs",
     "Jobs",
     "Jobs"
    ],
-   "detail": "123287 bytes, text/html",
+   "detail": "123489 bytes, text/html",
    "url": "https://www.scribbr.com/jobs/"
   },
   {
@@ -2105,7 +2095,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 252,
+   "latency_ms": 389,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -2120,14 +2110,14 @@
    "suggested_tier": 2,
    "status": "ok",
    "http": 200,
-   "latency_ms": 1240,
+   "latency_ms": 1856,
    "items": 18,
    "sample": [
     "Employer Brand Promise",
     "Life at CACTUS",
     "Open Positions"
    ],
-   "detail": "167955 bytes, text/html",
+   "detail": "168760 bytes, text/html",
    "url": "https://www.cactusglobal.com/careers/"
   },
   {
@@ -2139,10 +2129,10 @@
    "suggested_tier": 2,
    "status": "empty",
    "http": 200,
-   "latency_ms": 337,
+   "latency_ms": 219,
    "items": 0,
    "sample": [],
-   "detail": "46386 bytes, text/html",
+   "detail": "695926 bytes, text/html",
    "url": "https://nagwa.bamboohr.com/careers/list"
   },
   {
@@ -2154,10 +2144,10 @@
    "suggested_tier": 2,
    "status": "empty",
    "http": 200,
-   "latency_ms": 141,
+   "latency_ms": 157,
    "items": 0,
    "sample": [],
-   "detail": "46386 bytes, text/html",
+   "detail": "695926 bytes, text/html",
    "url": "https://abwaab.bamboohr.com/careers/list"
   },
   {
@@ -2169,10 +2159,10 @@
    "suggested_tier": 2,
    "status": "empty",
    "http": 200,
-   "latency_ms": 124,
+   "latency_ms": 174,
    "items": 0,
    "sample": [],
-   "detail": "46386 bytes, text/html",
+   "detail": "695926 bytes, text/html",
    "url": "https://noonacademy.bamboohr.com/careers/list"
   },
   {
@@ -2184,7 +2174,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 240,
+   "latency_ms": 421,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -2199,7 +2189,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 251,
+   "latency_ms": 341,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -2214,7 +2204,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 246,
+   "latency_ms": 383,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -2229,7 +2219,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 329,
+   "latency_ms": 369,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -2244,7 +2234,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 320,
+   "latency_ms": 363,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -2259,7 +2249,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 314,
+   "latency_ms": 428,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -2272,12 +2262,12 @@
    "adapter": "rippling_json",
    "confidence": "guess",
    "suggested_tier": 2,
-   "status": "not_found",
-   "http": 404,
-   "latency_ms": 314,
+   "status": "blocked",
+   "http": 403,
+   "latency_ms": 53,
    "items": 0,
    "sample": [],
-   "detail": "HTTP 404",
+   "detail": "HTTP 403 + challenge page",
    "url": "https://ats.rippling.com/deel/jobs"
   },
   {
@@ -2287,12 +2277,12 @@
    "adapter": "rippling_json",
    "confidence": "guess",
    "suggested_tier": 2,
-   "status": "not_found",
-   "http": 404,
-   "latency_ms": 392,
+   "status": "blocked",
+   "http": 403,
+   "latency_ms": 37,
    "items": 0,
    "sample": [],
-   "detail": "HTTP 404",
+   "detail": "HTTP 403 + challenge page",
    "url": "https://ats.rippling.com/remote/jobs"
   },
   {
@@ -2302,12 +2292,12 @@
    "adapter": "rippling_json",
    "confidence": "guess",
    "suggested_tier": 2,
-   "status": "not_found",
-   "http": 404,
-   "latency_ms": 401,
+   "status": "blocked",
+   "http": 403,
+   "latency_ms": 27,
    "items": 0,
    "sample": [],
-   "detail": "HTTP 404",
+   "detail": "HTTP 403 + challenge page",
    "url": "https://ats.rippling.com/oyster/jobs"
   },
   {
@@ -2319,10 +2309,10 @@
    "suggested_tier": 2,
    "status": "empty",
    "http": 200,
-   "latency_ms": 175,
+   "latency_ms": 558,
    "items": 0,
    "sample": [],
-   "detail": "56447 bytes, text/html",
+   "detail": "61587 bytes, text/html",
    "url": "https://jobs.jobvite.com/telusinternational/search?nl=1&format=rss"
   },
   {
@@ -2334,10 +2324,10 @@
    "suggested_tier": 2,
    "status": "empty",
    "http": 200,
-   "latency_ms": 253,
+   "latency_ms": 515,
    "items": 0,
    "sample": [],
-   "detail": "56447 bytes, text/html",
+   "detail": "61587 bytes, text/html",
    "url": "https://jobs.jobvite.com/concentrix/search?nl=1&format=rss"
   },
   {
@@ -2349,10 +2339,10 @@
    "suggested_tier": 2,
    "status": "empty",
    "http": 200,
-   "latency_ms": 148,
+   "latency_ms": 320,
    "items": 0,
    "sample": [],
-   "detail": "56447 bytes, text/html",
+   "detail": "61587 bytes, text/html",
    "url": "https://jobs.jobvite.com/teleperformance/search?nl=1&format=rss"
   },
   {
@@ -2364,7 +2354,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 318,
+   "latency_ms": 391,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -2379,7 +2369,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 341,
+   "latency_ms": 471,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",
@@ -2394,7 +2384,7 @@
    "suggested_tier": 2,
    "status": "not_found",
    "http": 404,
-   "latency_ms": 309,
+   "latency_ms": 417,
    "items": 0,
    "sample": [],
    "detail": "HTTP 404",

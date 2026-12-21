@@ -2,16 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "UNIRMCT - United Nations International Residual Mechanism for Criminal Tribunals": {
-    "name": "UNIRMCT - United Nations International Residual Mechanism for Criminal Tribunals",
-    "legitimacy_score": 50,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [],
-    "last_updated": "2026-11-20T16:06:30.410723+00:00"
-  },
   "ReliefWeb": {
     "name": "ReliefWeb",
     "legitimacy_score": 60,

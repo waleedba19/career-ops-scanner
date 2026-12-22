@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-09-22T19:32:30.540873+00:00",
-    "matched_count": 0,
-    "all_count": 6494,
-    "jobs": []
-  },
-  {
     "date": "2026-09-23T11:14:39.500398+00:00",
     "matched_count": 0,
     "all_count": 6451,
@@ -1507,5 +1501,20 @@
     "matched_count": 0,
     "all_count": 6825,
     "jobs": []
+  },
+  {
+    "date": "2026-12-22T15:00:13.245767+00:00",
+    "matched_count": 1,
+    "all_count": 6875,
+    "jobs": [
+      {
+        "title": "TRANSLATOR, ARABIC",
+        "company": "UNSMIL - United Nations Support Mission in Libya",
+        "url": "https://www.impactpool.org/jobs/1254801",
+        "score": 95,
+        "category": "Arabic Translation",
+        "source": "impactpool"
+      }
+    ]
   }
 ]

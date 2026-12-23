@@ -1,50 +1,12 @@
 [
   {
+    "url": "https://www.impactpool.org/jobs/1254801",
     "title": "TRANSLATOR, ARABIC",
     "company": "UNSMIL - United Nations Support Mission in Libya",
-    "url": "https://www.impactpool.org/jobs/1254801",
-    "location": "Tripoli",
-    "posted": "",
-    "description": "UNSMIL - United Nations Support Mission in Libya \u00b7 Tripoli \u00b7 NO-C",
-    "salary": "",
-    "source": "impactpool",
     "score": 95,
     "category": "Arabic Translation",
-    "why": [
-      "translator, arabic (title)",
-      "matches Arabic Translation profile"
-    ],
-    "dup_pool": true,
-    "ai_insight": "{\n  \"technical_skills\": {\"score\": 50, \"reason\": \"Job matches Arabic translation need\"},\n  \"experience_match\": {\"score\": 45, \"reason\": \"Relevant legal/academic translation experience\"},\n  \"behavioral_fit\": {\"score\": 40, \"reason\": \"Prefers remote, job on\u2011site\"},\n  \"location_logistics\": {\"verdict\": \"FA",
-    "urgency_score": 0,
-    "desperation_index": 40,
-    "pain_points": "Needs native Arabic speaker (rare); Translation backlog / scaling",
-    "email_guessed": false,
-    "hiring_email": "",
-    "email_verified": false,
-    "all_emails": [],
-    "opportunity_score": 44,
-    "company_research": {
-      "name": "UNSMIL - United Nations Support Mission in Libya",
-      "legitimacy_score": 50,
-      "remote_friendly": true,
-      "size_estimate": "unknown",
-      "industry": "unknown",
-      "red_flags": [],
-      "positive_signals": [],
-      "last_updated": "2026-12-12T23:06:05.741601+00:00"
-    },
-    "company_legitimacy": 50,
-    "company_summary": "",
-    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/UNSMIL - United Nations Suppor_TRANSLATOR, ARABIC_20261222.pdf",
-    "cover_letter_type": "translation",
-    "cover_letter_ai": false,
-    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/UNSMIL - United Nations Suppor_TRANSLATOR, ARABIC_20261222.json",
-    "interview_prep_generated": true,
-    "interview_question_count": 12,
-    "lifecycle_status": "old",
     "found_date": "2026-12-22T14:59:54.653861+00:00",
     "expires_date": "2026-12-25T14:59:54.653861+00:00",
-    "scan_date": "2026-12-22T16:59:54.937286+02:00"
+    "lifecycle_status": "old"
   }
 ]

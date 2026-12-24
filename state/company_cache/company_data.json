@@ -75,5 +75,15 @@
     "red_flags": [],
     "positive_signals": [],
     "last_updated": "2026-12-18T13:49:33.310656+00:00"
+  },
+  "Translator (Arabic) (P-3)": {
+    "name": "Translator (Arabic) (P-3)",
+    "legitimacy_score": 50,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [],
+    "last_updated": "2026-12-24T14:50:49.661309+00:00"
   }
 }

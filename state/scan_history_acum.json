@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-09-23T11:36:55.201209+00:00",
-    "matched_count": 1,
-    "all_count": 6517,
-    "jobs": [
-      {
-        "title": "Interpreter \u2013 Arabic/Sudanese Arabic",
-        "company": "IRC - International Rescue Committee",
-        "url": "https://www.impactpool.org/jobs/1221265",
-        "score": 100,
-        "category": "Arabic Translation",
-        "source": "impactpool"
-      }
-    ]
-  },
-  {
     "date": "2026-09-23T11:43:22.286461+00:00",
     "matched_count": 1,
     "all_count": 6457,
@@ -1531,6 +1516,21 @@
         "score": 75,
         "category": "Arabic Translation",
         "source": "impactpool"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25T14:42:47.682493+00:00",
+    "matched_count": 1,
+    "all_count": 6793,
+    "jobs": [
+      {
+        "title": "Arabic LQA Specialist",
+        "company": "Keywords Studios",
+        "url": "https://jp.linkedin.com/jobs/view/arabic-lqa-specialist-at-keywords-studios-4506303176",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
       }
     ]
   }

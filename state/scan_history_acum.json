@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-09-23T11:43:22.286461+00:00",
-    "matched_count": 1,
-    "all_count": 6457,
-    "jobs": [
-      {
-        "title": "Interpreter \u2013 Arabic/Sudanese Arabic",
-        "company": "IRC - International Rescue Committee",
-        "url": "https://www.impactpool.org/jobs/1221265",
-        "score": 100,
-        "category": "Arabic Translation",
-        "source": "impactpool"
-      }
-    ]
-  },
-  {
     "date": "2026-09-24T12:48:55.453508+00:00",
     "matched_count": 3,
     "all_count": 6420,
@@ -1531,6 +1516,29 @@
         "score": 100,
         "category": "Arabic Translation",
         "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26T14:08:44.776989+00:00",
+    "matched_count": 2,
+    "all_count": 6830,
+    "jobs": [
+      {
+        "title": "Arabic Interpreter",
+        "company": "International Committee of the Red Cross - ICRC",
+        "url": "https://ch.linkedin.com/jobs/view/arabic-interpreter-at-international-committee-of-the-red-cross-icrc-4473715888",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
+      },
+      {
+        "title": "Translator (Arabic) (P-3)",
+        "company": "ICC - International Criminal Court",
+        "url": "https://www.impactpool.org/jobs/1255500",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "impactpool"
       }
     ]
   }

@@ -1,49 +1,92 @@
 [
   {
-    "title": "Arabic LQA Specialist",
-    "company": "Keywords Studios",
-    "url": "https://jp.linkedin.com/jobs/view/arabic-lqa-specialist-at-keywords-studios-4506303176",
-    "location": "Remote \u2014 Suginami, Tokyo, Japan",
-    "posted": "2026-12-24",
-    "description": "As a leading game localization company, we offer integrated text, audio localization and localization QA for all regions, languages and platforms, ensuring a fully authentic offering for players worldwide. Our global footprint across Asia, Oceania, Europe, and the Americas enables us to run 24-hour follow-the-sun workflows, our professional translators and game developers continue to work on your project around the clock, delivering on even the most challenging timelines. The team at Keywords Studios handle media localization and translation services for any project size, from indie to AAA games. We help you speak to global audiences by translating your games for your target language and dialect, and ensure expert quality control throughout the game development and translation process through both technology solutions and human oversight. The Arabic LQA Specialist will analyse in-game text to validate grammar, syntax, spelling and proper localization on mobile platform. In addition, they will also review and perform exhaustive Arabic language tests to ensure text and audio respect the cultural aspects of a game's local edition, remains in context and is consistent throughout. The Arabic LQA Specialist is responsible for testing, identifying, recording and suggesting fixes to potential bugs relating to language, implementation and user interface (UI) issues. This role involves collaboration with in-house Linguists and LQA Specialists to ensure the highest linguistic standards in mobile games. We are offering a 12-month FTC , with the possibility of renewal based on performance and other factors. Responsibilities Verify linguistic accuracy of the text in all tested products and check for typographical, grammatical and punctuation errors Collaborate with the Arabic translators in the team and external vendors, to ensure high standards of linguistic quality are achieved Verify the correct implementation of the localized text. Ensure that all text is correctly displayed Ensure that the text is consistent, and only correct approved terminology is used Assess cultural appropriateness and check politically sensitive content Identify, isolate, and document localization bugs clearly and concisely in a bug database Verify that bugs have been fixed and implemented correctly Run test cases and checklists Help back up the Arabic translators in the team when required on linguistic tasks Build a deep knowledge of various video games, their mechanics, and debug menus Collaborate with the team to create test cases based on existing templates Requirements Native level Arabic speaker Excellent verbal and written communication skills, both in Arabic and English Strong interest in video games and the gaming industry Outstanding attention to detail Good PC knowledge and proficient knowledge of Google Workspace is ideal The ability to write accurate, unambiguous and concise documentation in English and your native language Strong interpersonal skills. Used to working wi",
+    "title": "Arabic Interpreter",
+    "company": "International Committee of the Red Cross - ICRC",
+    "url": "https://ch.linkedin.com/jobs/view/arabic-interpreter-at-international-committee-of-the-red-cross-icrc-4473715888",
+    "location": "Remote \u2014 Geneva, Geneva, Switzerland",
+    "posted": "2026-12-25",
+    "description": "What We Do The International Committee of the Red Cross (ICRC) works worldwide to provide humanitarian protection and assistance to people affected by conflict and armed violence. We take action in response to emergencies and at the same time promote respect for international humanitarian law. We are an independent and neutral organization, and our mandate stems essentially from the Geneva Conventions of 1949. We work closely with National Red Cross and Red Crescent Societies and with their International Federation in order to ensure a concerted, rational and rapid humanitarian response to the needs of the victims of armed conflict or any other situation of internal violence. We direct and coordinate the international activities conducted in these situations. Purpose Language is at the heart of humanitarian action; it enables dialogue, builds trust, and ensures that people affected by conflict can express themselves and be heard. The ICRC Interpreter plays a critical role in enabling this by facilitating accurate and meaningful communication among ICRC delegates, affected populations, authorities, and other stakeholders. Through interpretation in sensitive and complex contexts, including protection activities, visits to detainees, family reunification processes, and dialogue with parties to conflict, the Interpreter ensures that every conversation can take place with clarity, respect, and confidentiality. This is a unique, people-centered role that goes beyond translating words. It requires judgment, cultural awareness, and a deep understanding of the humanitarian principles guiding the ICRC\u2019s work, helping build bridges of understanding where communication can make a real difference. Accountabilities & Functional Responsibilities Oral interpretation: from Arabic to English and vice versa during confidential interviews with people deprived of liberty, ICRC institutional dissemination, ICRC dialogue with authorities, activities to establish the family links which includes delivering Red Cross messages, family tracing and visits to families of detainees. Written translation: translation of Arabic language (newspaper articles, correspondence, etc.) into written English. Analysis and reporting as required: analysis of conditions of detention, security and other matters relating to the ICRC's mandate. Can be asked to provide support on other protection activities as needed. Relationships Externally, interacts with the authorities, representatives of other organizations and beneficiaries, both within and outside places of detention. May be called upon to develop a network of contacts related to operational needs. Internally, interacts with staff in other departments. Required Profile And Skills Excellent command of English (C1) required Excellent command of Arabic (C1) required Proficiency in other ICRC operational languages (English, French, Spanish, Russian, Arabic, Portuguese) is a strong asset. 2 years of professional experience. Previous interpret",
     "salary": "",
     "source": "linkedin",
     "matched_query": "arabic translator",
-    "postedISO": "2026-12-24T00:00:00",
+    "postedISO": "2026-12-25T00:00:00",
     "score": 100,
     "category": "Arabic Translation",
     "why": [
-      "arabic translator (description)",
+      "arabic interpreter (title)",
       "remote/worldwide (bonus)",
-      "matches Arabic Translation profile",
-      "trusted translation/language employer (company boost)"
+      "matches Arabic Translation profile"
     ],
-    "company_boost": 50,
+    "company_boost": 0,
     "is_fresh": true,
-    "age_hours": 38.65611636722222,
+    "age_hours": 38.07758508805556,
     "flags": [],
-    "company_website": "https://www.keywordsstudios.com",
+    "company_website": "",
     "email": "",
     "tier": "STRONG",
-    "ai_insight": "{\n  \"technical_skills\": {\"score\": 95, \"reason\": \"Exact Arabic-English localization and QA required\"},\n  \"experience_match\": {\"score\": 92, \"reason\": \"5+ years translation & localization, CAT tools\"},\n  \"behavioral_fit\": {\"score\": 90, \"reason\": \"Remote, flexible, academic\u2011style work\"},\n  \"location_log",
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 85,
+        "reason": "Arabic-English bilingual role, close to translation"
+      },
+      "experience_match": {
+        "score": 80,
+        "reason": "Strong translation background, no direct interpreter record"
+      },
+      "behavioral_fit": {
+        "score": 90,
+        "reason": "Remote, flexible, aligns with candidate\u2019s preferences"
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "Remote position, no residency restriction mentioned"
+      },
+      "career_alignment": {
+        "score": 80,
+        "reason": "Language service role supports translation career path"
+      },
+      "overall_score": 83,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "Native Arabic speaker with C1 English",
+        "5+ years translation & localization experience"
+      ],
+      "gaps": [
+        "No explicit interpreter experience",
+        "Limited humanitarian sector exposure"
+      ],
+      "recommendation": "Apply and emphasize your translation expertise, language training, and ability to deliver accurate bilingual communication in remote settings.",
+      "interview_prep": "1. \"Tell us about any interpreting you\u2019ve done, especially under pressure.\" \u2013 Highlight translation work, any ad\u2011hoc interpreting, and stress your quick, accurate language switching. 2. \"How do you ensure confidentiality and accuracy with sensitive documents?\" \u2013 Discuss your legal translation experience, QA processes, and use of CAT tools. 3. \"Can you work remotely and travel if needed for field missions?\" \u2013 Confirm remote readiness, flexibility, and past remote collaboration.",
+      "one_line_summary": "Native Arabic translator with strong bilingual skills; good remote fit for ICRC interpreter role."
+    },
+    "ai_insight": "Native Arabic translator with strong bilingual skills; good remote fit for ICRC interpreter role.",
+    "ai_overall_score": 83,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "Native Arabic speaker with C1 English",
+      "5+ years translation & localization experience"
+    ],
+    "ai_gaps": [
+      "No explicit interpreter experience",
+      "Limited humanitarian sector exposure"
+    ],
+    "ai_recommendation": "Apply and emphasize your translation expertise, language training, and ability to deliver accurate bilingual communication in remote settings.",
+    "ai_interview_prep": "1. \"Tell us about any interpreting you\u2019ve done, especially under pressure.\" \u2013 Highlight translation work, any ad\u2011hoc interpreting, and stress your quick, accurate language switching. 2. \"How do you ensure confidentiality and accuracy with sensitive documents?\" \u2013 Discuss your legal translation experience, QA processes, and use of CAT tools. 3. \"Can you work remotely and travel if needed for field missions?\" \u2013 Confirm remote readiness, flexibility, and past remote collaboration.",
+    "ai_technical_skills": 85,
+    "ai_experience_match": 80,
+    "ai_behavioral_fit": 90,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 80,
     "urgency_score": 0,
     "desperation_index": 0,
-    "pain_points": "No native QA, backlog of Arabic content",
-    "email_guessed": true,
-    "hiring_email": "careers@keywordsstudios.com",
-    "email_verified": true,
-    "all_emails": [
-      "careers@keywordsstudios.com",
-      "hr@keywordsstudios.com",
-      "jobs@keywordsstudios.com",
-      "hiring@keywordsstudios.com",
-      "info@keywordsstudios.com"
-    ],
+    "pain_points": "Needs native Arabic speaker (rare)",
+    "email_guessed": false,
+    "hiring_email": "",
+    "email_verified": false,
+    "all_emails": [],
     "opportunity_score": 30,
-    "company_domain": "keywordsstudios.com",
-    "email_source": "guess",
     "company_research": {
-      "name": "Keywords Studios",
+      "name": "International Committee of the Red Cross - ICRC",
       "legitimacy_score": 60,
       "remote_friendly": true,
       "size_estimate": "unknown",
@@ -52,20 +95,22 @@
       "positive_signals": [
         "Listed on major job board"
       ],
-      "last_updated": "2026-12-25T14:42:33.072229+00:00"
+      "last_updated": "2026-12-26T14:08:29.438970+00:00"
     },
     "company_legitimacy": 60,
     "company_summary": "1 positive signals",
     "score_adjustment": 2,
     "deep_read": {
-      "url": "https://jp.linkedin.com/jobs/view/arabic-lqa-specialist-at-keywords-studios-4506303176",
-      "title": "Arabic LQA Specialist",
-      "description": "As a leading game localization company, we offer integrated text, audio localization and localization QA for all regions, languages and platforms, ensuring a fully authentic offering for players worldwide. Our global footprint across Asia, Oceania, Europe, and the Americas enables us to run 24-hour follow-the-sun workflows, our professional translators and game developers continue to work on your project around the clock, delivering on even the most challenging timelines. The team at Keywords Studios handle media localization and translation services for any project size, from indie to AAA games. We help you speak to global audiences by translating your games for your target language and dialect, and ensure expert quality control throughout the game development and translation process through both technology solutions and human oversight. The Arabic LQA Specialist will\u00a0analyse\u00a0in-game text to validate grammar, syntax, spelling and proper localization on\u00a0mobile\u00a0platform. In addition, they will also review and perform\u00a0exhaustive\u00a0Arabic language tests to ensure text and audio respect the cultural aspects of a game's local edition, remains in context and is consistent throughout. The Arabic\u00a0LQA Specialist is responsible for testing, identifying, recording and suggesting fixes to potential bugs relating to language, implementation\u00a0and\u00a0user\u00a0interface (UI) issues. This role involves collaboration with in-house Linguists and LQA Specialists to ensure the highest linguistic standards in mobile games. We are offering a 12-month FTC\u202f, with the possibility of renewal based on performance and other factors. Responsibilities Verify linguistic accuracy of the text in all tested products and check for typographical, grammatical and punctuation errors Collaborate with the Arabic translators in the team and external vendors, to ensure high standards of linguistic quality are achieved Verify the correct implementation of the localized text. Ensure that all text is correctly displayed Ensure that the text is consistent, and only correct approved terminology is used Assess cultural appropriateness and check politically sensitive content Identify, isolate, and document localization bugs clearly and concisely in a bug database Verify that bugs have been fixed and implemented correctly Run test cases and checklists Help back up the Arabic translators in the team when required on linguistic tasks Build a deep knowledge of various video games, their mechanics, and debug menus Collaborate with the team to create test cases based on existing templates Requirements Native level Arabic speaker Excellent verbal and written communication skills, both in Arabic and English Strong interest in video games and the gaming industry Outstanding attention to detail Good PC knowledge and proficient knowledge of Google Workspace is ideal The ability to write accurate, unambiguous and concise documentation in English and your native language Strong interpersonal skills. Used to working wi",
+      "url": "https://ch.linkedin.com/jobs/view/arabic-interpreter-at-international-committee-of-the-red-cross-icrc-4473715888",
+      "title": "Arabic Interpreter",
+      "description": "What We Do The International Committee of the Red Cross (ICRC) works worldwide to provide humanitarian protection and assistance to people affected by conflict and armed violence. We take action in response to emergencies and at the same time promote respect for international humanitarian law. We are an independent and neutral organization, and our mandate stems essentially from the Geneva Conventions of 1949. We work closely with National Red Cross and Red Crescent Societies and with their International Federation in order to ensure a concerted, rational and rapid humanitarian response to the needs of the victims of armed conflict or any other situation of internal violence. We direct and coordinate the international activities conducted in these situations. Purpose Language is at the heart of humanitarian action; it enables dialogue, builds trust, and ensures that people affected by conflict can express themselves and be heard. The ICRC Interpreter plays a critical role in enabling this by facilitating accurate and meaningful communication among ICRC delegates, affected populations, authorities, and other stakeholders. Through interpretation in sensitive and complex contexts, including protection activities, visits to detainees, family reunification processes, and dialogue with parties to conflict, the Interpreter ensures that every conversation can take place with clarity, respect, and confidentiality. This is a unique, people-centered role that goes beyond translating words. It requires judgment, cultural awareness, and a deep understanding of the humanitarian principles guiding the ICRC\u2019s work, helping build bridges of understanding where communication can make a real difference. Accountabilities & Functional Responsibilities Oral interpretation: from Arabic to English and vice versa during confidential interviews with people deprived of liberty, ICRC institutional dissemination, ICRC dialogue with authorities, activities to establish the family links which includes delivering Red Cross messages, family tracing and visits to families of detainees. Written translation: translation of Arabic language (newspaper articles, correspondence, etc.) into written English. Analysis and reporting as required: analysis of conditions of detention, security and other matters relating to the ICRC's mandate. Can be asked to provide support on other protection activities as needed. Relationships Externally, interacts with the authorities, representatives of other organizations and beneficiaries, both within and outside places of detention. May be called upon to develop a network of contacts related to operational needs. Internally, interacts with staff in other departments. Required Profile And Skills Excellent command of English (C1) required Excellent command of Arabic (C1) required Proficiency in other ICRC operational languages (English, French, Spanish, Russian, Arabic, Portuguese) is a strong asset. 2 years of professional experience. Previous interpret",
       "eligibility": [
-        "refrain from using AI assistance\u00a0or third-party\u00a0tools or\u00a0services that could influence, capture, or otherwise interfere with the authenticity of the assessment process"
+        "be in good health and will have to do a medical check-up prior to departure in the field",
+        "possess a driving licence (for manual transmission vehicles)",
+        "be prepared to accept unaccompanied postings (i.e. no spouse, partner, children or dependents) for the first two missions (minimum 12 months each) or total of 24 months"
       ],
       "requirements": [
-        "in related fields is an advantage +1 year experience in localization QA is an advantage Familiarity with bug tracking and/or task management platforms, such as Jira or Trello, is an advantage"
+        "is an advantage. Strongly motivated by humanitarian work"
       ],
       "contact": {},
       "deadline": null,
@@ -74,20 +119,71 @@
       "is_remote": true
     },
     "eligibility": [
-      "refrain from using AI assistance\u00a0or third-party\u00a0tools or\u00a0services that could influence, capture, or otherwise interfere with the authenticity of the assessment process"
+      "be in good health and will have to do a medical check-up prior to departure in the field",
+      "possess a driving licence (for manual transmission vehicles)",
+      "be prepared to accept unaccompanied postings (i.e. no spouse, partner, children or dependents) for the first two missions (minimum 12 months each) or total of 24 months"
     ],
     "requirements": [
-      "in related fields is an advantage +1 year experience in localization QA is an advantage Familiarity with bug tracking and/or task management platforms, such as Jira or Trello, is an advantage"
+      "is an advantage. Strongly motivated by humanitarian work"
     ],
-    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/Keywords Studios_Arabic LQA Specialist_20261225.pdf",
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/International Committee of the_Arabic Interpreter_20261226.pdf",
     "cover_letter_type": "translation",
     "cover_letter_ai": false,
-    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/Keywords Studios_Arabic LQA Specialist_20261225.json",
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/International Committee of the_Arabic Interpreter_20261226.json",
     "interview_prep_generated": true,
     "interview_question_count": 12,
     "lifecycle_status": "new",
-    "found_date": "2026-12-25T14:42:33.943353+00:00",
-    "expires_date": "2026-12-28T14:42:33.943353+00:00",
-    "scan_date": "2026-12-25T16:42:34.995368+02:00"
+    "found_date": "2026-12-26T14:08:30.356428+00:00",
+    "expires_date": "2026-12-29T14:08:30.356428+00:00",
+    "scan_date": "2026-12-26T16:08:31.814198+02:00"
+  },
+  {
+    "title": "Translator (Arabic) (P-3)",
+    "company": "ICC - International Criminal Court",
+    "url": "https://www.impactpool.org/jobs/1255500",
+    "location": "The Hague",
+    "posted": "",
+    "description": "ICC - International Criminal Court \u00b7 The Hague \u00b7 P-3, International Professional - Internationally recruited position - Mid level",
+    "salary": "",
+    "source": "impactpool",
+    "score": 100,
+    "category": "Arabic Translation",
+    "why": [
+      "translator (arabic (title)",
+      "international listing (bonus)",
+      "matches Arabic Translation profile"
+    ],
+    "dup_pool": true,
+    "ai_insight": "{\n  \"technical_skills\": {\"score\": 95, \"reason\": \"Exact Arabic-English translation role\"},\n  \"experience_match\": {\"score\": 95, \"reason\": \"5+ years legal & academic translation\"},\n  \"behavioral_fit\": {\"score\": 60, \"reason\": \"Prefers remote; ICC likely on\u2011site\"},\n  \"location_logistics\": {\"verdict\": \"FA",
+    "urgency_score": 0,
+    "desperation_index": 40,
+    "pain_points": "Needs native Arabic speaker (rare); Translation backlog / scaling",
+    "email_guessed": false,
+    "hiring_email": "",
+    "email_verified": false,
+    "all_emails": [],
+    "opportunity_score": 46,
+    "company_research": {
+      "name": "ICC - International Criminal Court",
+      "legitimacy_score": 50,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [],
+      "positive_signals": [],
+      "last_updated": "2026-12-26T14:08:29.439524+00:00"
+    },
+    "company_legitimacy": 50,
+    "company_summary": "",
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/ICC - International Criminal C_Translator (Arabic) (P-3)_20261226.pdf",
+    "cover_letter_type": "translation",
+    "cover_letter_ai": false,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/ICC - International Criminal C_Translator (Arabic) (P-3)_20261226.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "lifecycle_status": "old",
+    "found_date": "2026-12-26T14:08:30.356428+00:00",
+    "expires_date": "2026-12-29T14:08:30.356428+00:00",
+    "scan_date": "2026-12-26T16:08:31.814198+02:00"
   }
 ]

@@ -113,6 +113,12 @@
         "reason": "open_pool_onsite_or_restricted",
         "date": "2026-12-21T16:50:56.362033+00:00"
       }
+    ],
+    "TGMC": [
+      {
+        "reason": "ai_poor_fit",
+        "date": "2026-12-28T17:42:41.272644+00:00"
+      }
     ]
   },
   "domains": {
@@ -124,7 +130,7 @@
     ]
   },
   "categories": {
-    "Arabic Translation": 15,
+    "Arabic Translation": 16,
     "Translation (any pair)": 5,
     "Language Services (company)": 1,
     "Admin": 1
@@ -219,7 +225,12 @@
       "title": "TRANSLATOR, ARABIC",
       "reason": "ai_poor_fit",
       "date": "2026-12-20T13:15:20.171541+00:00"
+    },
+    {
+      "title": "Senior Arabic-English Translator",
+      "reason": "ai_poor_fit",
+      "date": "2026-12-28T17:42:41.272687+00:00"
     }
   ],
-  "updated": "2026-12-21T16:51:13.030186+00:00"
+  "updated": "2026-12-28T17:42:41.272692+00:00"
 }

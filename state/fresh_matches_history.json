@@ -16,7 +16,6 @@
       "matches Arabic Translation profile"
     ],
     "dup_pool": true,
-    "ai_insight": "{\n  \"technical_skills\": {\"score\": 50, \"reason\": \"Exact Arabic\u2011English translation needed but on\u2011site location limits fit\"},\n  \"experience_match\": {\"score\": 50, \"reason\": \"Strong legal/academic translation background aligns\"},\n  \"behavioral_fit\": {\"score\": 20, \"reason\": \"Candidate seeks remote work, ",
     "urgency_score": 0,
     "desperation_index": 40,
     "pain_points": "Needs native Arabic speaker (rare); Translation backlog / scaling",
@@ -37,25 +36,15 @@
     },
     "company_legitimacy": 50,
     "company_summary": "",
-    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/ICC - International Criminal C_Translator (Arabic) (P-3)_20261228.pdf",
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/ICC - International Criminal C_Translator (Arabic) (P-3)_20261229.pdf",
     "cover_letter_type": "translation",
     "cover_letter_ai": false,
-    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/ICC - International Criminal C_Translator (Arabic) (P-3)_20261228.json",
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/ICC - International Criminal C_Translator (Arabic) (P-3)_20261229.json",
     "interview_prep_generated": true,
     "interview_question_count": 12,
     "lifecycle_status": "old",
     "found_date": "2026-12-26T14:08:30.356428+00:00",
-    "expires_date": "2026-12-31T17:42:42.706710+00:00",
-    "scan_date": "2026-12-28T19:42:43.478659+02:00"
-  },
-  {
-    "url": "https://ch.linkedin.com/jobs/view/arabic-interpreter-at-international-committee-of-the-red-cross-icrc-4473715888",
-    "title": "Arabic Interpreter",
-    "company": "International Committee of the Red Cross - ICRC",
-    "score": 95,
-    "category": "Arabic Translation",
-    "found_date": "2026-12-26T14:08:30.356428+00:00",
-    "expires_date": "2026-12-29T14:08:30.356428+00:00",
-    "lifecycle_status": "old"
+    "expires_date": "2027-01-01T15:47:34.056715+00:00",
+    "scan_date": "2026-12-29T17:47:34.299633+02:00"
   }
 ]

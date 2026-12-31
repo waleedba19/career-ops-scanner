@@ -2,16 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Interpreter/Associate Translation Officer: Dinka - Arabic - English": {
-    "name": "Interpreter/Associate Translation Officer: Dinka - Arabic - English",
-    "legitimacy_score": 50,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [],
-    "last_updated": "2026-11-30T20:09:05.889729+00:00"
-  },
   "BIG Language Solutions": {
     "name": "BIG Language Solutions",
     "legitimacy_score": 60,
@@ -109,5 +99,17 @@
     "red_flags": [],
     "positive_signals": [],
     "last_updated": "2026-12-26T14:08:29.439524+00:00"
+  },
+  "INDEX Media UAE": {
+    "name": "INDEX Media UAE",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-31T15:15:59.697446+00:00"
   }
 }

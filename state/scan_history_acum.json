@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-09-24T18:03:24.913574+00:00",
-    "matched_count": 0,
-    "all_count": 6427,
-    "jobs": []
-  },
-  {
     "date": "2026-09-25T12:46:25.333436+00:00",
     "matched_count": 0,
     "all_count": 6320,
@@ -1468,6 +1462,29 @@
     "matched_count": 1,
     "all_count": 6723,
     "jobs": [
+      {
+        "title": "Translator (Arabic) (P-3)",
+        "company": "ICC - International Criminal Court",
+        "url": "https://www.impactpool.org/jobs/1255500",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "impactpool"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31T15:16:21.885459+00:00",
+    "matched_count": 2,
+    "all_count": 6714,
+    "jobs": [
+      {
+        "title": "Translator- Arabic Speaker",
+        "company": "INDEX Media UAE",
+        "url": "https://ae.linkedin.com/jobs/view/translator-arabic-speaker-at-index-media-uae-4505727744",
+        "score": 97,
+        "category": "Arabic Translation",
+        "source": "linkedin"
+      },
       {
         "title": "Translator (Arabic) (P-3)",
         "company": "ICC - International Criminal Court",

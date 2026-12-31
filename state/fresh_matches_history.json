@@ -16,7 +16,6 @@
       "matches Arabic Translation profile"
     ],
     "dup_pool": true,
-    "ai_insight": "{\n  \"technical_skills\": {\"score\": 50, \"reason\": \"Job matches Arabic translation but on\u2011site only\"},\n  \"experience_match\": {\"score\": 50, \"reason\": \"Relevant legal/academic translation experience\"},\n  \"behavioral_fit\": {\"score\": 25, \"reason\": \"Candidate seeks remote, job is on\u2011site\"},\n  \"location_logi",
     "urgency_score": 0,
     "desperation_index": 40,
     "pain_points": "Needs native Arabic speaker (rare); Translation backlog / scaling",
@@ -37,15 +36,132 @@
     },
     "company_legitimacy": 50,
     "company_summary": "",
-    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/ICC - International Criminal C_Translator (Arabic) (P-3)_20261230.pdf",
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/ICC - International Criminal C_Translator (Arabic) (P-3)_20261231.pdf",
     "cover_letter_type": "translation",
     "cover_letter_ai": false,
-    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/ICC - International Criminal C_Translator (Arabic) (P-3)_20261230.json",
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/ICC - International Criminal C_Translator (Arabic) (P-3)_20261231.json",
     "interview_prep_generated": true,
     "interview_question_count": 12,
     "lifecycle_status": "old",
     "found_date": "2026-12-26T14:08:30.356428+00:00",
-    "expires_date": "2027-01-02T15:02:30.384018+00:00",
-    "scan_date": "2026-12-30T17:02:30.729465+02:00"
+    "expires_date": "2027-01-03T15:16:00.131423+00:00",
+    "scan_date": "2026-12-31T17:16:00.499702+02:00"
+  },
+  {
+    "title": "Translator- Arabic Speaker",
+    "company": "INDEX Media UAE",
+    "url": "https://ae.linkedin.com/jobs/view/translator-arabic-speaker-at-index-media-uae-4505727744",
+    "location": "Remote \u2014 Dubai, Dubai, United Arab Emirates",
+    "posted": "2026-12-31",
+    "description": "Job Summary The Translator is responsible for accurately translating written content between English and Arabic, ensuring the original meaning, tone, and formatting are consistently preserved. This role involves carefully reviewing and understanding the context of the material, utilizing appropriate linguistic resources and translation tools, and proofreading completed work to ensure clarity, accuracy, and quality. Key Roles and Responsibilities Translate written content accurately between Arabic and English while maintaining the original meaning and tone. Ensure translations reflect the context, intent, and cultural nuances of the source material. Verify the accuracy of technical terms and terminology throughout the content. Proofread and edit translated content to ensure it is grammatically correct and well-expressed. Correct spelling, punctuation, grammar, and stylistic errors. Ensure consistency in language, tone, and formatting across all materials. Write clear, engaging, and original content when required. Develop slogans, taglines, and messaging for campaigns and marketing materials. Adapt and revise content for advertisements, digital platforms, and scripts based on feedback. Review the layout and overall presentation of documents to ensure logical structure and visual clarity. Check captions for images and ensure correct alignment with visuals. Verify spacing, positioning, and formatting of content elements. Follow ethical standards and maintain confidentiality of all information handled. Ensure all content adheres to internal guidelines and external regulations. Review content to avoid any legal or reputational risks. Key Skills and Qualifications Bachelor's degree in Translation or a related field. Excellent command of English and Arabic grammar, with strong spelling and proofreading skills. Minimum of 5 years of experience in English-to-Arabic and Arabic-to-English translation. Proven experience working as a Translator, Copywriter, and Proofreader. Strong understanding of customer expectations, market dynamics, and business requirements. Demonstrated dependability, self-motivation, and the ability to work independently.",
+    "salary": "",
+    "source": "linkedin",
+    "matched_query": "arabic linguist",
+    "postedISO": "2026-12-31T00:00:00",
+    "score": 97,
+    "category": "Arabic Translation",
+    "why": [
+      "translator- arabic (title)",
+      "matches Arabic Translation profile"
+    ],
+    "company_boost": 0,
+    "is_fresh": true,
+    "age_hours": 15.2033398325,
+    "flags": [],
+    "company_website": "",
+    "email": "",
+    "tier": "STRONG",
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 95,
+        "reason": "Exact Arabic\u2011English translation and proofreading required"
+      },
+      "experience_match": {
+        "score": 95,
+        "reason": "5+ years direct translation, legal & academic specialization"
+      },
+      "behavioral_fit": {
+        "score": 90,
+        "reason": "Remote, flexible work aligns with candidate\u2019s preferences"
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "Remote role, no residency or visa constraints"
+      },
+      "career_alignment": {
+        "score": 95,
+        "reason": "Directly advances translation/localization career goals"
+      },
+      "overall_score": 94,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "Native Arabic, C1 English",
+        "Legal & academic translation expertise",
+        "Experience with CAT tools and terminology management"
+      ],
+      "gaps": [
+        "Limited media\u2011specific localization experience",
+        "No explicit mention of industry\u2011specific glossaries"
+      ],
+      "recommendation": "Highly recommend applying; the role matches core skills and career objectives.",
+      "interview_prep": "1. How do you ensure cultural nuance in Arabic\u2011English translations? \u2013 Explain contextual research, native intuition, and QA process. 2. Describe your workflow with CAT tools and translation memory. \u2013 Detail tool selection, termbase maintenance, and efficiency gains. 3. How do you handle tight deadlines without compromising quality? \u2013 Discuss prioritization, batch processing, and client communication.",
+      "one_line_summary": "Ideal remote Arabic\u2011English translator role \u2013 strong skill and career match."
+    },
+    "ai_insight": "Ideal remote Arabic\u2011English translator role \u2013 strong skill and career match.",
+    "ai_overall_score": 94,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "Native Arabic, C1 English",
+      "Legal & academic translation expertise",
+      "Experience with CAT tools and terminology management"
+    ],
+    "ai_gaps": [
+      "Limited media\u2011specific localization experience",
+      "No explicit mention of industry\u2011specific glossaries"
+    ],
+    "ai_recommendation": "Highly recommend applying; the role matches core skills and career objectives.",
+    "ai_interview_prep": "1. How do you ensure cultural nuance in Arabic\u2011English translations? \u2013 Explain contextual research, native intuition, and QA process. 2. Describe your workflow with CAT tools and translation memory. \u2013 Detail tool selection, termbase maintenance, and efficiency gains. 3. How do you handle tight deadlines without compromising quality? \u2013 Discuss prioritization, batch processing, and client communication.",
+    "ai_technical_skills": 95,
+    "ai_experience_match": 95,
+    "ai_behavioral_fit": 90,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 95,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "No native QA, backlog of Arabic content; Translation backlog / scaling",
+    "email_guessed": false,
+    "hiring_email": "contact@indexuae.com",
+    "email_verified": true,
+    "all_emails": [
+      "contact@indexuae.com"
+    ],
+    "opportunity_score": 28,
+    "company_domain": "indexuae.com",
+    "email_source": "dns",
+    "company_research": {
+      "name": "INDEX Media UAE",
+      "legitimacy_score": 60,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [],
+      "positive_signals": [
+        "Listed on major job board"
+      ],
+      "last_updated": "2026-12-31T15:15:59.697446+00:00"
+    },
+    "company_legitimacy": 60,
+    "company_summary": "1 positive signals",
+    "score_adjustment": 2,
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/INDEX Media UAE_Translator- Arabic Speaker_20261231.pdf",
+    "cover_letter_type": "translation",
+    "cover_letter_ai": false,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/INDEX Media UAE_Translator- Arabic Speaker_20261231.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "lifecycle_status": "new",
+    "found_date": "2026-12-31T15:16:00.131423+00:00",
+    "expires_date": "2027-01-03T15:16:00.131423+00:00",
+    "scan_date": "2026-12-31T17:16:00.499702+02:00"
   }
 ]

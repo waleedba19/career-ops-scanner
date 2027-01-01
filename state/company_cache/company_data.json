@@ -111,5 +111,15 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-31T15:15:59.697446+00:00"
+  },
+  "untalent_arabic": {
+    "name": "untalent_arabic",
+    "legitimacy_score": 50,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [],
+    "last_updated": "2027-01-01T15:46:26.798095+00:00"
   }
 }

@@ -2,18 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "BIG Language Solutions": {
-    "name": "BIG Language Solutions",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-12-03T08:55:04.712155+00:00"
-  },
   "TRANSLATOR, ARABIC": {
     "name": "TRANSLATOR, ARABIC",
     "legitimacy_score": 50,
@@ -121,5 +109,15 @@
     "red_flags": [],
     "positive_signals": [],
     "last_updated": "2027-01-01T15:46:26.798095+00:00"
+  },
+  "UNOG - United Nations Office at Geneva": {
+    "name": "UNOG - United Nations Office at Geneva",
+    "legitimacy_score": 50,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [],
+    "last_updated": "2027-01-02T14:26:28.157298+00:00"
   }
 }

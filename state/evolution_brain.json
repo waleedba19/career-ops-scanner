@@ -1,21 +1,12 @@
 {
-  "total_scans": 287,
-  "total_matches": 456,
-  "streak_days": 23,
-  "last_scan_date": "2027-01-01",
-  "total_jobs_scanned": 1308882,
+  "total_scans": 288,
+  "total_matches": 459,
+  "streak_days": 24,
+  "last_scan_date": "2027-01-02",
+  "total_jobs_scanned": 1315495,
   "best_day_matches": 34,
   "best_day_date": "2026-09-18",
   "daily_history": [
-    {
-      "date": "2026-10-03",
-      "total_fetched": 6577,
-      "matches": 1,
-      "old_verified": 0,
-      "near_misses": 3,
-      "sources": 31,
-      "fresh_count": 32
-    },
     {
       "date": "2026-10-04",
       "total_fetched": 6666,
@@ -816,12 +807,21 @@
       "near_misses": 2,
       "sources": 26,
       "fresh_count": 265
+    },
+    {
+      "date": "2027-01-02",
+      "total_fetched": 6613,
+      "matches": 3,
+      "old_verified": 1,
+      "near_misses": 2,
+      "sources": 27,
+      "fresh_count": 385
     }
   ],
   "category_trends": {
     "Arabic Translation": {
-      "count": 191,
-      "last_seen": "2027-01-01"
+      "count": 194,
+      "last_seen": "2027-01-02"
     },
     "Editing": {
       "count": 61,
@@ -910,8 +910,8 @@
       "last_seen": "2026-12-31"
     },
     "impactpool": {
-      "matches": 54,
-      "last_seen": "2027-01-01"
+      "matches": 56,
+      "last_seen": "2027-01-02"
     },
     "greenhouse": {
       "matches": 33,
@@ -950,8 +950,8 @@
       "last_seen": "2026-09-19"
     },
     "untalent_arabic": {
-      "matches": 2,
-      "last_seen": "2027-01-01"
+      "matches": 3,
+      "last_seen": "2027-01-02"
     }
   },
   "user_applied": [],

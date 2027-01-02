@@ -16,7 +16,6 @@
       "matches Arabic Translation profile"
     ],
     "dup_pool": true,
-    "ai_insight": "{\n  \"technical_skills\": {\"score\": 50, \"reason\": \"Exact Arabic translation needed but on\u2011site location limits fit\"},\n  \"experience_match\": {\"score\": 50, \"reason\": \"Direct legal/academic translation experience, but cannot work on\u2011site\"},\n  \"behavioral_fit\": {\"score\": 30, \"reason\": \"Candidate",
     "urgency_score": 0,
     "desperation_index": 40,
     "pain_points": "Needs native Arabic speaker (rare); Translation backlog / scaling",
@@ -37,31 +36,32 @@
     },
     "company_legitimacy": 50,
     "company_summary": "",
-    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/ICC - International Criminal C_Translator (Arabic) (P-3)_20270101.pdf",
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/ICC - International Criminal C_Translator (Arabic) (P-3)_20270102.pdf",
     "cover_letter_type": "translation",
     "cover_letter_ai": false,
-    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/ICC - International Criminal C_Translator (Arabic) (P-3)_20270101.json",
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/ICC - International Criminal C_Translator (Arabic) (P-3)_20270102.json",
     "interview_prep_generated": true,
     "interview_question_count": 12,
     "lifecycle_status": "old",
     "found_date": "2026-12-26T14:08:30.356428+00:00",
-    "expires_date": "2027-01-04T15:46:27.137443+00:00",
-    "scan_date": "2027-01-01T17:46:36.723173+02:00"
+    "expires_date": "2027-01-05T14:26:28.597055+00:00",
+    "scan_date": "2027-01-02T16:26:31.819752+02:00"
   },
   {
     "title": "LINGUIST, ARABIC (Documentation)",
-    "company": "untalent_arabic",
-    "url": "https://untalent.org/jobs/linguist-arabic-documentation",
-    "location": "Remote",
+    "company": "UNOG - United Nations Office at Geneva",
+    "url": "https://www.impactpool.org/jobs/1256172",
+    "location": "Geneva",
     "posted": "",
-    "description": "",
+    "description": "UNOG - United Nations Office at Geneva \u00b7 Geneva \u00b7 P-4, International Professional - Internationally recruited position - Mid level",
     "salary": "",
-    "source": "untalent_arabic",
-    "postedISO": "2027-01-01T15:44:14.256785+00:00",
+    "source": "impactpool",
+    "postedISO": "2027-01-02T14:23:36.938807+00:00",
     "score": 100,
     "category": "Arabic Translation",
     "why": [
       "linguist, arabic (title)",
+      "international listing (bonus)",
       "matches Arabic Translation profile"
     ],
     "company_boost": 0,
@@ -72,63 +72,119 @@
     "email": "",
     "tier": "STRONG",
     "is_old_verified": true,
+    "ai_insight": "{\n  \"technical_skills\": {\"score\": 53, \"reason\": \"Job focuses on Arabic documentation, matches translation expertise\"},\n  \"experience_match\": {\"score\": 53, \"reason\": \"5+ years Arabic\u2011English translation, legal & academic domains\"},\n  \"behavioral_fit\": {\"score\": 30, \"reason\": \"Candidate seeks remote w",
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "Needs native Arabic speaker (rare)",
+    "email_guessed": false,
+    "hiring_email": "",
+    "email_verified": false,
+    "all_emails": [],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "UNOG - United Nations Office at Geneva",
+      "legitimacy_score": 50,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [],
+      "positive_signals": [],
+      "last_updated": "2027-01-02T14:26:28.157298+00:00"
+    },
+    "company_legitimacy": 50,
+    "company_summary": "",
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/UNOG - United Nations Office a_LINGUIST, ARABIC (Documentation)_20270102.pdf",
+    "cover_letter_type": "virtual_assistant",
+    "cover_letter_ai": false,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/UNOG - United Nations Office a_LINGUIST, ARABIC (Documentation)_20270102.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "lifecycle_status": "new",
+    "found_date": "2027-01-02T14:26:28.597055+00:00",
+    "expires_date": "2027-01-05T14:26:28.597055+00:00",
+    "scan_date": "2027-01-02T16:26:31.819752+02:00"
+  },
+  {
+    "url": "https://ae.linkedin.com/jobs/view/translator-arabic-speaker-at-index-media-uae-4505727744",
+    "title": "Translator- Arabic Speaker",
+    "company": "INDEX Media UAE",
+    "score": 95,
+    "category": "Arabic Translation",
+    "found_date": "2026-12-31T15:16:00.131423+00:00",
+    "expires_date": "2027-01-03T15:16:00.131423+00:00",
+    "lifecycle_status": "old"
+  },
+  {
+    "title": "LINGUIST, ARABIC (Documentation)",
+    "company": "untalent_arabic",
+    "url": "https://untalent.org/jobs/linguist-arabic-documentation",
+    "location": "Remote",
+    "posted": "",
+    "description": "",
+    "salary": "",
+    "source": "untalent_arabic",
+    "score": 95,
+    "category": "Arabic Translation",
+    "why": [
+      "linguist, arabic (title)",
+      "matches Arabic Translation profile"
+    ],
+    "dup_pool": true,
     "ai_scoring": {
       "technical_skills": {
-        "score": 95,
-        "reason": "Exact Arabic-English translation & documentation focus"
+        "score": 92,
+        "reason": "Job demands Arabic documentation, aligns with translation/localization"
       },
       "experience_match": {
         "score": 95,
-        "reason": "5+ years translation, legal & academic specialization"
+        "reason": "Direct legal and academic translation experience"
       },
       "behavioral_fit": {
         "score": 90,
-        "reason": "Remote, flexible, academic\u2011oriented environment"
+        "reason": "Remote, flexible environment matches candidate preferences"
       },
       "location_logistics": {
         "verdict": "PASS",
-        "reason": "Fully remote, no residency restrictions"
+        "reason": "Remote worldwide, no residency restrictions"
       },
       "career_alignment": {
-        "score": 95,
-        "reason": "Directly advances translation/localization career"
+        "score": 93,
+        "reason": "Advances translation/localization career goals"
       },
-      "overall_score": 94,
+      "overall_score": 93,
       "verdict": "Strong Fit",
       "strengths": [
         "Arabic\u2011English translation expertise",
-        "Legal & academic domain knowledge",
-        "Remote work experience"
+        "Proven remote work and localization skills"
       ],
       "gaps": [
-        "Limited exposure to proprietary documentation standards",
-        "No explicit experience with industry\u2011specific style guides"
+        "Specific corporate documentation standards not listed",
+        "Limited exposure to large\u2011scale linguist team structures"
       ],
-      "recommendation": "Apply \u2013 the role aligns closely with Waleed\u2019s core skills and career goals.",
-      "interview_prep": "1. How do you ensure accuracy and legal compliance in Arabic\u2011English translations? \u2013 Highlight rigorous source verification, use of glossaries, and double\u2011checking with native\u2011speaker reviewers. 2. Describe your workflow for maintaining terminology consistency across large projects. \u2013 Explain use of CAT tools, translation memories, and term\u2011base management. 3. Which CAT tools and documentation platforms are you proficient with, and how do you integrate them into your workflow? \u2013 List SDL Trados, MemoQ, Wordfast, and describe workflow integration.",
-      "one_line_summary": "Ideal remote Arabic\u2011English linguist role matching Waleed\u2019s translation expertise."
+      "recommendation": "Apply confidently; emphasize legal/academic translation and CAT\u2011tool proficiency.",
+      "interview_prep": "1. How do you ensure accuracy in Arabic\u2011English legal translations? \u2013 Discuss source analysis, terminology checks, QA steps. 2. Which CAT tools and translation memory practices do you use? \u2013 Mention SDL Trados, MemoQ, TM maintenance. 3. How do you handle terminology consistency across projects? \u2013 Explain terminology database creation and review process.",
+      "one_line_summary": "Perfect remote Arabic\u2011English linguist role matching Waleed\u2019s translation expertise."
     },
-    "ai_insight": "Ideal remote Arabic\u2011English linguist role matching Waleed\u2019s translation expertise.",
-    "ai_overall_score": 94,
+    "ai_insight": "Perfect remote Arabic\u2011English linguist role matching Waleed\u2019s translation expertise.",
+    "ai_overall_score": 93,
     "ai_verdict": "Strong Fit",
     "ai_strengths": [
       "Arabic\u2011English translation expertise",
-      "Legal & academic domain knowledge",
-      "Remote work experience"
+      "Proven remote work and localization skills"
     ],
     "ai_gaps": [
-      "Limited exposure to proprietary documentation standards",
-      "No explicit experience with industry\u2011specific style guides"
+      "Specific corporate documentation standards not listed",
+      "Limited exposure to large\u2011scale linguist team structures"
     ],
-    "ai_recommendation": "Apply \u2013 the role aligns closely with Waleed\u2019s core skills and career goals.",
-    "ai_interview_prep": "1. How do you ensure accuracy and legal compliance in Arabic\u2011English translations? \u2013 Highlight rigorous source verification, use of glossaries, and double\u2011checking with native\u2011speaker reviewers. 2. Describe your workflow for maintaining terminology consistency across large projects. \u2013 Explain use of CAT tools, translation memories, and term\u2011base management. 3. Which CAT tools and documentation platforms are you proficient with, and how do you integrate them into your workflow? \u2013 List SDL Trados, MemoQ, Wordfast, and describe workflow integration.",
-    "ai_technical_skills": 95,
+    "ai_recommendation": "Apply confidently; emphasize legal/academic translation and CAT\u2011tool proficiency.",
+    "ai_interview_prep": "1. How do you ensure accuracy in Arabic\u2011English legal translations? \u2013 Discuss source analysis, terminology checks, QA steps. 2. Which CAT tools and translation memory practices do you use? \u2013 Mention SDL Trados, MemoQ, TM maintenance. 3. How do you handle terminology consistency across projects? \u2013 Explain terminology database creation and review process.",
+    "ai_technical_skills": 92,
     "ai_experience_match": 95,
     "ai_behavioral_fit": 90,
     "ai_location_verdict": "PASS",
-    "ai_career_alignment": 95,
+    "ai_career_alignment": 93,
     "urgency_score": 0,
-    "desperation_index": 0,
+    "desperation_index": 40,
     "pain_points": "Needs native Arabic speaker (rare)",
     "email_guessed": true,
     "hiring_email": "careers@untalent.org",
@@ -140,7 +196,7 @@
       "hiring@untalent.org",
       "info@untalent.org"
     ],
-    "opportunity_score": 30,
+    "opportunity_score": 44,
     "company_domain": "untalent.org",
     "email_source": "guess",
     "company_research": {
@@ -155,25 +211,15 @@
     },
     "company_legitimacy": 50,
     "company_summary": "",
-    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/untalent_arabic_LINGUIST, ARABIC (Documentation)_20270101.pdf",
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/untalent_arabic_LINGUIST, ARABIC (Documentation)_20270102.pdf",
     "cover_letter_type": "general",
     "cover_letter_ai": false,
-    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/untalent_arabic_LINGUIST, ARABIC (Documentation)_20270101.json",
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/untalent_arabic_LINGUIST, ARABIC (Documentation)_20270102.json",
     "interview_prep_generated": true,
     "interview_question_count": 12,
-    "lifecycle_status": "new",
+    "lifecycle_status": "old",
     "found_date": "2027-01-01T15:46:27.137443+00:00",
-    "expires_date": "2027-01-04T15:46:27.137443+00:00",
-    "scan_date": "2027-01-01T17:46:36.723173+02:00"
-  },
-  {
-    "url": "https://ae.linkedin.com/jobs/view/translator-arabic-speaker-at-index-media-uae-4505727744",
-    "title": "Translator- Arabic Speaker",
-    "company": "INDEX Media UAE",
-    "score": 95,
-    "category": "Arabic Translation",
-    "found_date": "2026-12-31T15:16:00.131423+00:00",
-    "expires_date": "2027-01-03T15:16:00.131423+00:00",
-    "lifecycle_status": "old"
+    "expires_date": "2027-01-05T14:26:28.597055+00:00",
+    "scan_date": "2027-01-02T16:26:31.819752+02:00"
   }
 ]
